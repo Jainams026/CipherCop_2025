@@ -1,0 +1,808 @@
+{
+    "file_metadata": {
+        "file_name": "DT Plus.apk",
+        "file_size_bytes": 24009451,
+        "analysis_timestamp_utc": "2025-09-01T06:54:07.259085",
+        "hashes": {
+            "md5": "95062493014cb02c7bd1f2be408eb1c6",
+            "sha1": "257afd8d2b2f855953c49466ad8a5bcf1121bdf4",
+            "sha256": "6729da65d4d4c1339c1b40f8875b85702001694e31e04d664c2c38d6bfc7088f"
+        }
+    },
+    "app_identity": {
+        "package_name": "com.drivetrackplus",
+        "app_label": "DT Plus",
+        "version_code": "309",
+        "version_name": "3.9",
+        "min_sdk_version": "23",
+        "target_sdk_version": "34",
+        "main_activity": "com.drivetrackplus.viewers.splash.GlanceActivity"
+    },
+    "certificate_analysis": {
+        "is_self_signed": true,
+        "fingerprint_sha256": "66ff3a4acb720233d69c46916a0cb6b1de719fdf908ebf17f96c05bc45bc072d",
+        "issuer": "CN=HPCL,OU=HPCL,O=HPCL",
+        "subject": "CN=HPCL,OU=HPCL,O=HPCL",
+        "valid_from_utc": "2015-10-07T12:03:27+00:00",
+        "valid_to_utc": "2065-09-24T12:03:27+00:00",
+        "serial_number": 2145866937
+    },
+    "manifest_analysis": {
+        "permissions": {
+            "count": 16,
+            "list": [
+                "android.permission.WRITE_EXTERNAL_STORAGE",
+                "android.permission.ACCESS_WIFI_STATE",
+                "android.permission.ACCESS_FINE_LOCATION",
+                "android.permission.VIBRATE",
+                "android.permission.RECEIVE_BOOT_COMPLETED",
+                "android.permission.ACCESS_COARSE_LOCATION",
+                "android.permission.FOREGROUND_SERVICE",
+                "android.permission.WAKE_LOCK",
+                "android.permission.NFC",
+                "android.permission.ACCESS_NETWORK_STATE",
+                "android.permission.INTERNET",
+                "android.permission.RECORD_AUDIO",
+                "android.permission.READ_EXTERNAL_STORAGE",
+                "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+                "android.permission.CAMERA",
+                "android.permission.READ_PHONE_STATE"
+            ],
+            "suspicious_permissions": {
+                "HIGH_RISK": {
+                    "android.permission.WRITE_EXTERNAL_STORAGE": "Allows an application to write to external storage.",
+                    "android.permission.ACCESS_FINE_LOCATION": "Allows an app to get precise location.",
+                    "android.permission.RECORD_AUDIO": "Allows an application to record audio.",
+                    "android.permission.CAMERA": "Required to be able to access the camera device."
+                },
+                "MEDIUM_RISK": {
+                    "android.permission.READ_PHONE_STATE": "Allows read only access to phone state, including the phone number of the device.",
+                    "android.permission.RECEIVE_BOOT_COMPLETED": "Allows an application to receive the ACTION_BOOT_COMPLETED that is broadcast after the system finishes booting.",
+                    "android.permission.INTERNET": "Allows applications to open network sockets."
+                }
+            }
+        },
+        "components": {
+            "counts": {
+                "activities": 29,
+                "services": 17,
+                "receivers": 11,
+                "providers": 4
+            },
+            "all_components": {
+                "activities": [
+                    "in.juspay.hypersdk.core.CustomtabResult",
+                    "easypay.appinvoke.AnalyticsManagerInfoDisplayActivity",
+                    "com.paytm.pgsdk.AioMatchUserActivity",
+                    "com.yalantis.ucrop.UCropActivity",
+                    "in.juspay.hypersdk.core.CustomtabActivity",
+                    "com.drivetrackplus.intro.IntroActivity",
+                    "in.juspay.hypernfc.NfcActivity",
+                    "com.payu.custombrowser.CBActivity",
+                    "com.drivetrackplus.viewers.unblockprelogin.UnblockPreLoginActivity",
+                    "com.ccavenue.indiasdk.PayOptionsActivity",
+                    "com.cargofl.sdk.dtplus.utils.PermissionsActivity",
+                    "com.drivetrackplus.viewers.cardbalance.recharge.HdfcResponseActivity",
+                    "com.cargofl.sdk.dtplus.views.activities.CameraActivity",
+                    "com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+                    "com.drivetrackplus.viewers.landing.LandingActivity",
+                    "com.cargofl.sdk.dtplus.views.activities.SdkMainActivity",
+                    "com.ccavenue.indiasdk.WebViewActivity",
+                    "com.ccavenue.indiasdk.PayOptionsListViewActivity",
+                    "com.karumi.dexter.DexterActivity",
+                    "com.drivetrackplus.viewers.splash.GlanceActivity",
+                    "com.payu.upisdk.upiintent.PaymentResponseUpiSdkActivity",
+                    "com.drivetrackplus.viewers.contact.ContactTypeActivity",
+                    "com.paytm.pgsdk.PaytmPGActivity",
+                    "com.drivetrackplus.ViewDeInstallationListFragment",
+                    "com.drivetrackplus.viewers.home.HomeActivity",
+                    "com.journeyapps.barcodescanner.CaptureActivity",
+                    "com.drivetrackplus.viewers.contact.ContactDetailsActivity",
+                    "com.google.android.gms.common.api.GoogleApiActivity",
+                    "com.payu.ui.view.activities.CheckoutActivity"
+                ],
+                "services": [
+                    "com.google.firebase.components.ComponentDiscoveryService",
+                    "androidx.work.impl.background.systemjob.SystemJobService",
+                    "com.ccavenue.indiasdk.utility.TimerService",
+                    "com.google.android.gms.measurement.AppMeasurementService",
+                    "com.google.android.gms.measurement.AppMeasurementJobService",
+                    "androidx.room.MultiInstanceInvalidationService",
+                    "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+                    "androidx.work.impl.foreground.SystemForegroundService",
+                    "com.amazonaws.mobileconnectors.s3.transferutility.TransferService",
+                    "com.paytm.pgsdk.IntentServicePreNotification",
+                    "com.paytm.pgsdk.IntentServicePostNotification",
+                    "easypay.appinvoke.utils.EasyPayConfigDownloader",
+                    "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+                    "easypay.appinvoke.utils.AnalyticsService",
+                    "com.payu.custombrowser.services.SnoozeService",
+                    "androidx.work.impl.background.systemalarm.SystemAlarmService",
+                    "com.google.android.gms.auth.api.signin.RevocationBoundService"
+                ],
+                "receivers": [
+                    "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+                    "androidx.profileinstaller.ProfileInstallReceiver",
+                    "androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver",
+                    "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy",
+                    "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy",
+                    "androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy",
+                    "androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver",
+                    "androidx.work.impl.background.systemalarm.RescheduleReceiver",
+                    "androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy",
+                    "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+                    "com.google.android.gms.measurement.AppMeasurementReceiver"
+                ],
+                "providers": [
+                    "androidx.core.content.FileProvider",
+                    "com.google.firebase.provider.FirebaseInitProvider",
+                    "androidx.startup.InitializationProvider",
+                    "androidx.core.content.FileProvider"
+                ]
+            },
+            "exported_components": {
+                "activities": [
+                    "com.drivetrackplus.viewers.splash.GlanceActivity",
+                    "in.juspay.hypersdk.core.CustomtabResult"
+                ],
+                "services": [
+                    "com.google.android.gms.auth.api.signin.RevocationBoundService",
+                    "androidx.work.impl.background.systemjob.SystemJobService"
+                ],
+                "receivers": [
+                    "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+                    "androidx.profileinstaller.ProfileInstallReceiver"
+                ]
+            }
+        }
+    },
+    "code_analysis": {
+        "network": {
+            "hardcoded_urls": [
+                "http://acs.amazonaws.com",
+                "http://easypay.paytm.in",
+                "http://juspay.in",
+                "http://logback.qos.ch",
+                "http://pest.w3.org",
+                "http://pgp-staging.paytm.in",
+                "http://s3.amazonaws.com",
+                "http://schemas.android.com",
+                "http://schemas.xmlsoap.org",
+                "http://undefined",
+                "http://www.cs.caltech.edu",
+                "http://www.ngs.ac.uk",
+                "http://www.slf4j.org",
+                "http://www.w3.org",
+                "http://xml.org",
+                "https://accounts.google.com",
+                "https://amazonpay.amazon.in",
+                "https://api.ipify.org",
+                "https://api.payu.in",
+                "https://app-measurement.com",
+                "https://bizcheckouttest.payu.in",
+                "https://cargofl.com",
+                "https://cbjs.payu.in",
+                "https://cbstatic.payu.in",
+                "https://debug.logs.juspay.net",
+                "https://firebase-settings.crashlytics.com",
+                "https://firebase.google.com",
+                "https://github.com",
+                "https://goo.gl",
+                "https://goo.gle",
+                "https://google.com",
+                "https://hpcl.drivetrackplus.com",
+                "https://in.api.clevertap.com",
+                "https://info.payu.in",
+                "https://issuetracker.google.com",
+                "https://logs.juspay.in",
+                "https://mercury.citruspay.com",
+                "https://mobapi.drivetrackplus.com",
+                "https://mobiledev.payu.in",
+                "https://mobiletest.payu.in",
+                "https://mwsrec.npci.org.in",
+                "https://netbanking.hdfcbank.com",
+                "https://netbanking.yesbank.co.in",
+                "https://overmind.datatheorem.com",
+                "https://pagead2.googlesyndication.com",
+                "https://pguat.paytm.com",
+                "https://play.google.com",
+                "https://plus.google.com",
+                "https://qasecure.ccavenue.com",
+                "https://reports.crashlytics.com",
+                "https://s3-us-west-1.amazonaws.com",
+                "https://s3.ap-south-1.amazonaws.com",
+                "https://sboxmercury.citruspay.com",
+                "https://secure.ccavenue.com",
+                "https://secure.paytm.in",
+                "https://secure.payu.in",
+                "https://secure4.arcot.com",
+                "https://securegw-preprod.paytm.in",
+                "https://securegw-stage.paytm.in",
+                "https://securegw.paytm.in",
+                "https://sentry.payu.in",
+                "https://static.payu.in",
+                "https://stgsecure.ccavenue.com",
+                "https://swasrec.npci.org.in",
+                "https://swasrec2.npci.org.in",
+                "https://test.ccavenue.com",
+                "https://test.payu.in",
+                "https://update.crashlytics.com",
+                "https://www.drivetrackplus.com",
+                "https://www.google.com",
+                "https://www.googleadservices.com",
+                "https://www.googleapis.com",
+                "https://www.hindustanpetroleum.com",
+                "https://www.payu.in"
+            ],
+            "hardcoded_ips": [
+                "1.1.1.22",
+                "1.1.3.1",
+                "1.1.3.10",
+                "1.1.3.2",
+                "1.1.3.3",
+                "1.1.3.4",
+                "1.1.3.5",
+                "1.1.3.6",
+                "1.1.3.7",
+                "1.1.3.8",
+                "1.1.3.9",
+                "1.12.1.3",
+                "1.12.1.4",
+                "1.12.1.5",
+                "1.12.1.6",
+                "1.2.156.197",
+                "1.2.2.1",
+                "1.2.2.2",
+                "1.2.2.3",
+                "1.2.2.4",
+                "1.2.2.5",
+                "1.2.2.6",
+                "1.2.250.1",
+                "1.2.643.2",
+                "1.2.643.7",
+                "1.2.804.2",
+                "1.3.1.1",
+                "1.3.132.0",
+                "1.3.132.1",
+                "1.3.133.16",
+                "1.3.14.3",
+                "1.3.14.7",
+                "1.3.36.3",
+                "1.3.36.8",
+                "1.3.6.1",
+                "1.9.16.0",
+                "1.9.16.1",
+                "1.9.16.2",
+                "1.9.16.3",
+                "1.9.16.5",
+                "1.9.16.6",
+                "1.9.4.1",
+                "101.3.4.2",
+                "101.3.4.22",
+                "101.3.4.42",
+                "2.16.840.1",
+                "2.5.1.1",
+                "2.5.29.14",
+                "2.5.29.15",
+                "2.5.29.16",
+                "2.5.29.17",
+                "2.5.29.18",
+                "2.5.29.19",
+                "2.5.29.20",
+                "2.5.29.21",
+                "2.5.29.23",
+                "2.5.29.24",
+                "2.5.29.27",
+                "2.5.29.28",
+                "2.5.29.29",
+                "2.5.29.30",
+                "2.5.29.31",
+                "2.5.29.32",
+                "2.5.29.33",
+                "2.5.29.35",
+                "2.5.29.36",
+                "2.5.29.37",
+                "2.5.29.46",
+                "2.5.29.54",
+                "2.5.29.55",
+                "2.5.29.56",
+                "2.5.29.60",
+                "2.5.29.9",
+                "2.5.4.10",
+                "2.5.4.11",
+                "2.5.4.12",
+                "2.5.4.13",
+                "2.5.4.14",
+                "2.5.4.15",
+                "2.5.4.16",
+                "2.5.4.17",
+                "2.5.4.18",
+                "2.5.4.19",
+                "2.5.4.20",
+                "2.5.4.21",
+                "2.5.4.22",
+                "2.5.4.23",
+                "2.5.4.24",
+                "2.5.4.25",
+                "2.5.4.26",
+                "2.5.4.27",
+                "2.5.4.28",
+                "2.5.4.3",
+                "2.5.4.31",
+                "2.5.4.32",
+                "2.5.4.33",
+                "2.5.4.34",
+                "2.5.4.35",
+                "2.5.4.4",
+                "2.5.4.41",
+                "2.5.4.42",
+                "2.5.4.43",
+                "2.5.4.44",
+                "2.5.4.45",
+                "2.5.4.46",
+                "2.5.4.47",
+                "2.5.4.49",
+                "2.5.4.5",
+                "2.5.4.50",
+                "2.5.4.51",
+                "2.5.4.54",
+                "2.5.4.6",
+                "2.5.4.65",
+                "2.5.4.7",
+                "2.5.4.72",
+                "2.5.4.8",
+                "2.5.4.9",
+                "2.5.4.97",
+                "2.5.8.1",
+                "223.101.256.1",
+                "3.1.2.1",
+                "3.1.3.3",
+                "3.1.3.4",
+                "3.1.3.5",
+                "4.1.188.7",
+                "4.1.311.10",
+                "4.1.311.20",
+                "5.5.7.1",
+                "5.5.7.16",
+                "5.5.7.3",
+                "5.5.7.48",
+                "5.5.7.9",
+                "5.5.8.1",
+                "61.1.1.1",
+                "61.1.1.3",
+                "7.1.1.1"
+            ],
+            "geolocated_ips": {
+                "1.1.1.22": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.1.1.22/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF28847550>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.1.3.1": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.1.3.1/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC37710>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.1.3.10": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.1.3.10/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC6DC10>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.1.3.2": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.1.3.2/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC74090>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.1.3.3": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.1.3.3/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF4AAB5950>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.1.3.4": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.1.3.4/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC36B90>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.1.3.5": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.1.3.5/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC74AD0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.1.3.6": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.1.3.6/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC76C90>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.1.3.7": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.1.3.7/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC84E10>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.1.3.8": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.1.3.8/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC24150>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.1.3.9": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.1.3.9/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC76E50>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.12.1.3": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.12.1.3/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC74C90>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.12.1.4": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.12.1.4/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC35BD0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.12.1.5": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.12.1.5/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC86050>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.12.1.6": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.12.1.6/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC87D10>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.2.156.197": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.2.156.197/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC95E10>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.2.2.1": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.2.2.1/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF4E226BD0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.2.2.2": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.2.2.2/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC369D0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.2.2.3": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.2.2.3/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC85190>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.2.2.4": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.2.2.4/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC75590>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.2.2.5": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.2.2.5/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC77150>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.2.2.6": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.2.2.6/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC96C90>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.2.250.1": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.2.250.1/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC74BD0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.2.643.2": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.2.643.2/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC37250>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.2.643.7": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.2.643.7/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC6D010>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.2.804.2": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.2.804.2/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC845D0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.3.1.1": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.3.1.1/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF155339D0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.3.132.0": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.3.132.0/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC97B50>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.3.132.1": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.3.132.1/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC6DA10>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.3.133.16": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.3.133.16/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC37290>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.3.14.3": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.3.14.3/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC86590>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.3.14.7": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.3.14.7/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC75610>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.3.36.3": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.3.36.3/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC97690>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.3.36.8": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.3.36.8/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC9C910>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.3.6.1": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.3.6.1/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC75010>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.9.16.0": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.9.16.0/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC861D0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.9.16.1": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.9.16.1/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC84D10>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.9.16.2": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.9.16.2/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC37810>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.9.16.3": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.9.16.3/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC94390>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.9.16.5": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.9.16.5/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC9C350>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.9.16.6": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.9.16.6/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC6D9D0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "1.9.4.1": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /1.9.4.1/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC37B50>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "101.3.4.2": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /101.3.4.2/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC84410>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "101.3.4.22": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /101.3.4.22/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF387B25D0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "101.3.4.42": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /101.3.4.42/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC74650>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.16.840.1": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.16.840.1/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC9C610>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.1.1": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.1.1/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3ACA4590>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.14": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.14/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC767D0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.15": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.15/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC87850>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.16": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.16/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC36A90>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.17": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.17/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC95C90>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.18": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.18/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC9E950>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.19": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.19/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3ACA5550>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.20": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.20/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC95950>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.21": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.21/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF39215810>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.23": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.23/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC84F50>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.24": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.24/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC765D0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.27": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.27/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC9CB10>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.28": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.28/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3ACA6490>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.29": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.29/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC75010>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.30": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.30/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC85F10>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.31": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.31/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC9D050>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.32": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.32/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC34810>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.33": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.33/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC97610>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.35": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.35/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3ACA5050>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.36": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.36/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF5FBDB750>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.37": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.37/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC36E90>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.46": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.46/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC9C250>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.54": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.54/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC6DE50>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.55": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.55/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC85790>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.56": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.56/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3ACA5290>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.60": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.60/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3ACAD190>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.29.9": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.29.9/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC87210>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.10": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.10/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC9F410>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.11": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.11/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC6FB90>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.12": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.12/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3ACA6D90>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.13": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.13/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC97A10>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.14": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.14/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3ACAC150>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.15": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.15/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC6D0D0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.16": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.16/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC84E90>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.17": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.17/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC37C50>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.18": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.18/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3ACA7C50>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.19": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.19/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3ACA4DD0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.20": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.20/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC9E910>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.21": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.21/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC94250>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.22": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.22/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3ACA4E10>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.23": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.23/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3ACA4810>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.24": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.24/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC37590>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.25": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.25/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC84810>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.26": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.26/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC6F190>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.27": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.27/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC96A50>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.28": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.28/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC6DF10>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.3": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.3/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC84890>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.31": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.31/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC34BD0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.32": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.32/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC9E890>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.33": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.33/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3ACA7FD0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.34": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.34/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3ACA61D0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.35": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.35/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC76510>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.4": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.4/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3ACA5810>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.41": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.41/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC37C50>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.42": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.42/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC9E550>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.43": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.43/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC96150>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.44": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.44/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC877D0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.45": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.45/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC76AD0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.46": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.46/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC6D650>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.47": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.47/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC86210>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.49": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.49/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC9C290>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.5": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.5/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC37B50>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.50": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.50/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC96150>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.51": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.51/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3ACA7B10>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.54": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.54/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3ACAC550>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.6": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.6/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC35950>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.65": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.65/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3ACA6050>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.7": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.7/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF376C5610>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.72": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.72/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC86050>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.8": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.8/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC9C650>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.9": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.9/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3ACADB50>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.4.97": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.4.97/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF5FC024D0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "2.5.8.1": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /2.5.8.1/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC86AD0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "223.101.256.1": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /223.101.256.1/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC864D0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "3.1.2.1": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /3.1.2.1/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3ACA6B90>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "3.1.3.3": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /3.1.3.3/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC9EAD0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "3.1.3.4": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /3.1.3.4/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC37190>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "3.1.3.5": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /3.1.3.5/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF384B6650>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "4.1.188.7": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /4.1.188.7/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF22852410>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "4.1.311.10": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /4.1.311.10/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC9E090>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "4.1.311.20": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /4.1.311.20/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC84BD0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "5.5.7.1": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /5.5.7.1/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC85A50>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "5.5.7.16": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /5.5.7.16/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3ACA6D90>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "5.5.7.3": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /5.5.7.3/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3ACAFB10>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "5.5.7.48": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /5.5.7.48/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC854D0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "5.5.7.9": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /5.5.7.9/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC97C50>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "5.5.8.1": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /5.5.8.1/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC9D190>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "61.1.1.1": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /61.1.1.1/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3ACA67D0>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "61.1.1.3": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /61.1.1.3/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3ACAED90>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "7.1.1.1": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /7.1.1.1/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001FF3AC37E10>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                }
+            }
+        },
+        "trackers_detected": [
+            "Firebase",
+            "Google AdMob"
+        ],
+        "suspicious_api_calls": {
+            "Reflection": [
+                "Ljava/lang/reflect/Method;->invoke"
+            ],
+            "Command Execution": [
+                "Ljava/lang/Runtime;->exec"
+            ],
+            "Device Identifiers": [
+                "Landroid/telephony/TelephonyManager;->getDeviceId"
+            ],
+            "Crypto": [
+                "Ljavax/crypto/Cipher;->getInstance"
+            ]
+        }
+    },
+    "resource_analysis": {
+        "native_libraries": "Could not retrieve native libraries (common in some APKs)."
+    }
+}

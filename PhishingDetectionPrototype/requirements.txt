@@ -1,0 +1,10 @@
+flask
+requests
+beautifulsoup4
+python-whois
+numpy
+xgboost
+scikit-learn
+pandas
+torch
+transformers

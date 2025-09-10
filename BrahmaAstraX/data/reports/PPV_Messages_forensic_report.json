@@ -1,0 +1,106 @@
+{
+    "file_metadata": {
+        "file_name": "PPV_Messages.apk",
+        "file_size_bytes": 2305079,
+        "analysis_timestamp_utc": "2025-09-09T20:50:30.992945",
+        "hashes": {
+            "md5": "37091441d9276e6cfd2b8c5d8df30f53",
+            "sha1": "f4900d76948fc49309db6f5e32a89be5f3cbef1c",
+            "sha256": "450b1a25b6ff0b0e0e736dc4f5f514312e4f5627a91b294b1967efd29ef941f2"
+        }
+    },
+    "app_identity": {
+        "package_name": "com.ppv.messages",
+        "app_label": "PPV Messages",
+        "version_code": "3",
+        "version_name": "1.0.3",
+        "min_sdk_version": "21",
+        "target_sdk_version": "34",
+        "main_activity": "com.ppv.messages.MainActivity"
+    },
+    "certificate_analysis": {
+        "is_self_signed": true,
+        "fingerprint_sha256": "11b533ea6c3bcc640830b3ff0891779c481929c739fa5327afb184b38a337c5d",
+        "issuer": "C=HU,O=Rocket IT Solutions",
+        "subject": "C=HU,O=Rocket IT Solutions",
+        "valid_from_utc": "2024-03-21T09:23:35+00:00",
+        "valid_to_utc": "2074-03-09T09:23:35+00:00",
+        "serial_number": 1
+    },
+    "manifest_analysis": {
+        "permissions": {
+            "count": 3,
+            "list": [
+                "android.permission.INTERNET",
+                "android.permission.ACCESS_NETWORK_STATE",
+                "com.ppv.messages.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+            ],
+            "suspicious_permissions": {
+                "MEDIUM_RISK": {
+                    "android.permission.INTERNET": "Allows applications to open network sockets."
+                }
+            }
+        },
+        "components": {
+            "counts": {
+                "activities": 2,
+                "services": 0,
+                "receivers": 1,
+                "providers": 1
+            },
+            "all_components": {
+                "activities": [
+                    "com.ppv.messages.MainActivity",
+                    "io.flutter.plugins.urllauncher.WebViewActivity"
+                ],
+                "services": [],
+                "receivers": [
+                    "androidx.profileinstaller.ProfileInstallReceiver"
+                ],
+                "providers": [
+                    "androidx.startup.InitializationProvider"
+                ]
+            },
+            "exported_components": {
+                "activities": [
+                    "com.ppv.messages.MainActivity"
+                ],
+                "receivers": [
+                    "androidx.profileinstaller.ProfileInstallReceiver"
+                ]
+            }
+        }
+    },
+    "code_analysis": {
+        "network": {
+            "hardcoded_urls": [
+                "http://dashif.org",
+                "http://g.co",
+                "http://ns.adobe.com",
+                "http://schemas.microsoft.com",
+                "http://www.w3.org",
+                "https://aomedia.org",
+                "https://default.url",
+                "https://developer.android.com",
+                "https://developer.apple.com",
+                "https://docs.flutter.dev",
+                "https://issuetracker.google.com",
+                "https://x"
+            ],
+            "hardcoded_ips": [],
+            "geolocated_ips": {}
+        },
+        "trackers_detected": [],
+        "suspicious_api_calls": {
+            "Reflection": [
+                "Ljava/lang/reflect/Method;->invoke"
+            ],
+            "Crypto": [
+                "Ljavax/crypto/Cipher;->getInstance"
+            ]
+        }
+    },
+    "resource_analysis": {
+        "native_libraries": "Could not retrieve native libraries (common in some APKs)."
+    }
+}

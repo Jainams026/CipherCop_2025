@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analysis Report - BrahmaAstraX AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap');
+        body { font-family: 'Roboto Mono', monospace; }
+        #alert-modal { display: none; }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-dark': '#1a202c',
+                        'brand-light-dark': '#2d3748',
+                        'brand-teal': '#4fd1c5',
+                        'brand-gray': '#a0aec0',
+                        'brand-light-gray': '#e2e8f0',
+                        'risk-high': '#f56565',
+                        'risk-medium': '#f6ad55',
+                        'risk-low': '#48bb78',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-dark text-brand-light-gray min-h-screen flex flex-col items-center p-4">
+
+    <audio id="alert-sound" src="{{ url_for('static', filename='sounds/alert.mp3') }}" preload="auto"></audio>
+
+    <div id="alert-modal" class="fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center p-4 z-50">
+        <div class="bg-brand-light-dark rounded-lg shadow-2xl p-6 md:p-8 max-w-lg w-full border-t-4 
+                    {% if 'High' in classification %} border-risk-high {% else %} border-risk-medium {% endif %}">
+            <div class="text-center">
+                <div class="text-5xl mb-4">🚨</div>
+                <h3 class="text-2xl font-bold text-white mb-2">
+                    {% if 'High' in classification %}Warning: High Risk Detected{% else %}Caution: Medium Risk Detected{% endif %}
+                </h3>
+                <p class="text-brand-gray">
+                    {% if 'High' in classification %}
+                        This site has multiple characteristics of a malicious or phishing website. **Do not enter any personal information.**
+                    {% else %}
+                        This site has suspicious properties. Proceed with extreme caution and avoid sharing sensitive data.
+                    {% endif %}
+                </p>
+                <button onclick="closeAlertAndSound()"
+                        class="mt-6 bg-brand-teal text-brand-dark font-bold py-2 px-6 rounded-md hover:bg-teal-300 transition duration-300">
+                    I Understand
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container mx-auto w-full max-w-5xl">
+        <header class="text-center my-8">
+            <h1 class="text-5xl font-bold text-white">Analysis Complete</h1>
+        </header>
+
+        <main class="bg-brand-light-dark rounded-lg shadow-2xl p-6 md:p-8">
+            <div class="text-center border-b border-gray-600 pb-4 mb-6">
+                <h4 class="text-lg">Report for: 
+                    <a href="{{ url }}" target="_blank" class="text-brand-teal hover:text-teal-300 break-all">{{ url }}</a>
+                </h4>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <h5 class="text-white text-xl font-bold mb-3">Risk Assessment</h5>
+                    {% set risk_class = 'bg-risk-low' %}
+                    {% if 'High' in classification %}{% set risk_class = 'bg-risk-high' %}{% endif %}
+                    {% if 'Medium' in classification %}{% set risk_class = 'bg-risk-medium' %}{% endif %}
+                    <div class="text-white font-bold text-lg py-2 px-4 rounded-md inline-block {{ risk_class }}">
+                        {{ classification }}
+                    </div>
+                </div>
+                <div>
+                    <h5 class="text-white text-xl font-bold mb-3">Key Findings</h5>
+                    <div class="space-y-2">
+                    {% for reason in reasons %}
+                        <p class="bg-gray-700 p-3 rounded-md text-red-300">🚨 {{ reason }}</p>
+                    {% else %}
+                        <p class="bg-gray-700 p-3 rounded-md text-green-300">✅ No major red flags detected.</p>
+                    {% endfor %}
+                    </div>
+                </div>
+            </div>
+
+             <div class="mt-8">
+                <h5 class="text-white text-xl font-bold mb-4">Technical Details</h5>
+                <div class="bg-gray-900 bg-opacity-50 rounded-lg overflow-hidden border border-gray-700">
+                    <table class="w-full text-left">
+                        <tbody class="divide-y divide-gray-700">
+                        {% for key, value in metadata.items() %}
+                            <tr class="hover:bg-gray-700 transition duration-200">
+                                <th class="py-3 px-4 font-semibold text-white w-1/3">{{ key }}</th>
+                                <td class="py-3 px-4 text-brand-gray break-words">
+                                    {% if value is mapping %}
+                                        {% for sub_key, sub_value in value.items() %}
+                                            <span class="text-white">{{ sub_key }}:</span> {{ sub_value }}<br>
+                                        {% endfor %}
+                                    {% else %}
+                                        {{ value }}
+                                    {% endif %}
+                                </td>
+                            </tr>
+                        {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="mt-8">
+                <h5 class="text-white text-xl font-bold mb-3">Live Screenshot</h5>
+                <div class="bg-gray-700 p-2 rounded-lg shadow-inner">
+                    {% if screenshot_path %}
+                        <img src="{{ url_for('static', filename=screenshot_path) }}?v={{ range(1, 9999) | random }}" alt="Website screenshot" class="rounded-md border-2 border-gray-600 w-full">
+                    {% else %}
+                        <div class="h-96 flex items-center justify-center bg-gray-800 rounded-md text-brand-gray">Screenshot Failed</div>
+                    {% endif %}
+                </div>
+            </div>
+        </main>
+
+        <div class="text-center my-8">
+            <a href="/" class="bg-brand-teal text-brand-dark font-bold py-3 px-8 rounded-md hover:bg-teal-300 transition duration-300 shadow-lg">Analyze Another URL</a>
+        </div>
+
+        <footer class="text-center mb-8">
+            <p class="text-brand-gray">&copy; 2025 - BrahmaAstraX Team</p>
+        </footer>
+    </div>
+
+    <script>
+        // NEW: Function to close the modal AND stop the sound
+        function closeAlertAndSound() {
+            const modal = document.getElementById('alert-modal');
+            const alertSound = document.getElementById('alert-sound');
+
+            // Hide the modal
+            modal.style.display = 'none';
+
+            // Stop the sound and reset its time
+            alertSound.pause();
+            alertSound.currentTime = 0;
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            {% if 'High' in classification or 'Medium' in classification %}
+                const alertSound = document.getElementById('alert-sound');
+                const modal = document.getElementById('alert-modal');
+                
+                modal.style.display = 'flex';
+                
+                alertSound.play().catch(error => {
+                    console.log("Audio playback failed. User interaction may be required.", error);
+                });
+            {% endif %}
+        });
+    </script>
+
+</body>
+</html>

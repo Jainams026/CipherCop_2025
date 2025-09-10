@@ -1,0 +1,7 @@
+file_size_bytes,min_sdk_version,target_sdk_version,self_signed_cert,cert_validity_days,permission_count,high_risk_permissions,medium_risk_permissions,activity_count,service_count,receiver_count,provider_count,exported_components_count,hardcoded_urls_count,hardcoded_ips_count,geolocated_ips_count,trackers_detected_count,suspicious_api_calls_count,native_libraries_count
+119201666,28,34,1,8030,48,7,3,158,31,22,15,12,99,41,41,3,7,0
+142147451,24,35,1,9125,39,8,3,217,24,23,14,18,150,69,69,2,5,0
+66525081,28,35,1,10958,54,7,3,16,22,28,11,4,58,116,116,2,7,0
+18969601,23,36,1,10000,28,6,4,15,24,25,5,23,40,0,0,1,6,0
+87575534,28,34,1,9125,33,7,3,23,30,21,7,14,32,0,0,2,6,0
+110571132,26,34,1,10958,38,6,4,10,19,20,12,12,52,2,2,2,5,0

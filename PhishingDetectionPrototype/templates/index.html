@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrahmaAstraX AI - Forensic Analyzer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font for a more tech-oriented feel */
+        @import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap');
+        body {
+            font-family: 'Roboto Mono', monospace;
+        }
+    </style>
+    <script>
+        // Optional: Custom Tailwind theme configuration
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-dark': '#1a202c',
+                        'brand-light-dark': '#2d3748',
+                        'brand-teal': '#4fd1c5',
+                        'brand-gray': '#a0aec0',
+                        'brand-light-gray': '#e2e8f0',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-dark text-brand-light-gray min-h-screen flex flex-col items-center justify-center p-4">
+
+    <div class="container mx-auto w-full max-w-2xl">
+        <header class="text-center mb-8">
+            <h1 class="text-5xl font-bold text-white">BrahmaAstraX</h1>
+            <p class="text-lg text-brand-teal">Forensic URL Analyzer</p>
+        </header>
+
+        <main class="bg-brand-light-dark rounded-lg shadow-2xl p-6 md:p-8">
+            <h5 class="text-center text-xl text-white mb-6">Enter Target URL to Analyze</h5>
+            <form action="/check" method="POST">
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <input 
+                        type="text" 
+                        class="flex-grow w-full bg-gray-700 text-white border-2 border-gray-600 rounded-md p-3 focus:border-brand-teal focus:ring-0 focus:outline-none transition duration-300" 
+                        name="url" 
+                        placeholder="e.g., example.com" 
+                        required>
+                    <button 
+                        type="submit" 
+                        class="bg-brand-teal text-brand-dark font-bold py-3 px-6 rounded-md hover:bg-teal-300 transition duration-300 shadow-lg">
+                        Analyze
+                    </button>
+                </div>
+                 {% if error %}
+                    <div class="bg-red-500 bg-opacity-20 border border-red-500 text-red-300 text-center p-3 rounded-md mt-4">{{ error }}</div>
+                {% endif %}
+            </form>
+        </main>
+
+        <footer class="text-center mt-12">
+            <p class="text-brand-gray">&copy; 2025 - BrahmaAstraX Team</p>
+        </footer>
+    </div>
+
+</body>
+</html>

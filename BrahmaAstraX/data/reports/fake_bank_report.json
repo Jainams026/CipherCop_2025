@@ -1,0 +1,1635 @@
+[
+    {
+        "file_metadata": {
+            "file_name": "Bank of Baroda Aadhar Update.apk",
+            "file_size_bytes": 4912150,
+            "analysis_timestamp_utc": "2025-08-31T22:38:21.648294",
+            "hashes": {
+                "md5": "d9b5809ef6fa73d99890e775e22f1788",
+                "sha1": "5c00735a930d97ea3c00381b245de1e40fa65b2f",
+                "sha256": "6164e3050ecf8f11a498ba452e713863b2d46bbb3e3fff5fbc0483931a354153"
+            }
+        },
+        "app_identity": {
+            "package_name": "com.smsrecevier.bots",
+            "app_label": "Bank of Baroda Aadhar Update",
+            "version_code": "3",
+            "version_name": "3.4",
+            "min_sdk_version": "24",
+            "target_sdk_version": "33",
+            "main_activity": null
+        },
+        "certificate_analysis": {
+            "is_self_signed": true,
+            "fingerprint_sha256": "492682f877607ee99df2ddd2bd5953fd727bdf6e19d397de9dbbafd582bcad75",
+            "issuer": "CN=np,OU=np,O=np,L=南京,ST=江苏,C=中国",
+            "subject": "CN=np,OU=np,O=np,L=南京,ST=江苏,C=中国",
+            "valid_from_utc": "2021-04-25T09:03:56+00:00",
+            "valid_to_utc": "3020-08-26T09:03:56+00:00",
+            "serial_number": 73398691
+        },
+        "manifest_analysis": {
+            "permissions": {
+                "count": 8,
+                "list": [
+                    "android.permission.FOREGROUND_SERVICE",
+                    "android.permission.INTERNET",
+                    "android.permission.SEND_SMS",
+                    "android.permission.RECEIVE_BOOT_COMPLETED",
+                    "android.permission.RECEIVE_SMS",
+                    "android.permission.BIND_NOTIFICATION_LISTENER_SERVICE",
+                    "android.permission.READ_SMS",
+                    "android.permission.ACCESS_NETWORK_STATE"
+                ],
+                "suspicious_permissions": {
+                    "HIGH_RISK": {
+                        "android.permission.SEND_SMS": "Allows an application to send SMS messages."
+                    },
+                    "MEDIUM_RISK": {
+                        "android.permission.RECEIVE_BOOT_COMPLETED": "Allows an application to receive the ACTION_BOOT_COMPLETED that is broadcast after the system finishes booting.",
+                        "android.permission.INTERNET": "Allows applications to open network sockets."
+                    }
+                }
+            },
+            "components": {
+                "counts": {
+                    "activities": 2,
+                    "services": 3,
+                    "receivers": 4,
+                    "providers": 2
+                },
+                "all_components": {
+                    "activities": [
+                        "com.permissioneverywhere.PermissionActivity",
+                        "com.smsrecevier.bots.MainActivity"
+                    ],
+                    "services": [
+                        "com.smsrecevier.bots.startupOnBootUpReceiver",
+                        "com.smsrecevier.bots.ReceiveSmsz",
+                        "com.smsrecevier.bots.ReceiveSms"
+                    ],
+                    "receivers": [
+                        "com.smsrecevier.bots.startupOnBootUpReceiver",
+                        "com.smsrecevier.bots.ReceiveSms",
+                        "roxma.org.sms_forward.SmsListener",
+                        "com.smsrecevier.bots.ReceiveSmsz"
+                    ],
+                    "providers": [
+                        "androidx.startup.InitializationProvider",
+                        "com.ۢۢۢۢۖۢۢۖۢۖۢۢۖۢۢۢۢۢۢۖۢۖۖۖۢۖۢۢۢۢ"
+                    ]
+                },
+                "exported_components": {}
+            }
+        },
+        "code_analysis": {
+            "network": {
+                "hardcoded_urls": [
+                    "http://schemas.android.com"
+                ],
+                "hardcoded_ips": [],
+                "geolocated_ips": {}
+            },
+            "trackers_detected": [],
+            "suspicious_api_calls": {
+                "Reflection": [
+                    "Ljava/lang/reflect/Method;->invoke"
+                ],
+                "Crypto": [
+                    "Ljavax/crypto/Cipher;->getInstance"
+                ]
+            }
+        },
+        "resource_analysis": {
+            "native_libraries": "Could not retrieve native libraries (common in some APKs)."
+        }
+    },
+    {
+        "file_metadata": {
+            "file_name": "best-mobile.apk",
+            "file_size_bytes": 20072145,
+            "analysis_timestamp_utc": "2025-08-31T22:41:37.236595",
+            "hashes": {
+                "md5": "2725e9ae81839a4ae69f8f362fc4d7e1",
+                "sha1": "81833829fda154b743addf3572889d96f95fec22",
+                "sha256": "188bbdb899be2da401ac0471ba4d10693612fa1067f2ea0987cc6e1afcfd4374"
+            }
+        },
+        "app_identity": {
+            "package_name": "cm.aptoide.pt",
+            "app_label": "Aptoide",
+            "version_code": "12060",
+            "version_name": "9.22.5.3",
+            "min_sdk_version": "16",
+            "target_sdk_version": "32",
+            "main_activity": "cm.aptoide.pt.view.MainActivity"
+        },
+        "certificate_analysis": {
+            "is_self_signed": true,
+            "fingerprint_sha256": "73534d45c1345a4783c7eff2cf6038551ab5fdf09673f32c68c3b0864baa80e4",
+            "issuer": "ST=Portugal",
+            "subject": "ST=Portugal",
+            "valid_from_utc": "2009-09-22T14:53:51+00:00",
+            "valid_to_utc": "2034-09-16T14:53:51+00:00",
+            "serial_number": 1253631231
+        },
+        "manifest_analysis": {
+            "permissions": {
+                "count": 25,
+                "list": [
+                    "android.permission.USE_CREDENTIALS",
+                    "android.permission.CAMERA",
+                    "android.permission.ACCESS_WIFI_STATE",
+                    "android.permission.WRITE_SYNC_SETTINGS",
+                    "android.permission.RECEIVE_BOOT_COMPLETED",
+                    "android.permission.GET_ACCOUNTS",
+                    "android.permission.INSTALL_PACKAGES",
+                    "android.permission.WAKE_LOCK",
+                    "android.permission.MANAGE_ACCOUNTS",
+                    "com.android.launcher.permission.INSTALL_SHORTCUT",
+                    "android.permission.CHANGE_WIFI_MULTICAST_STATE",
+                    "android.permission.QUERY_ALL_PACKAGES",
+                    "android.permission.READ_EXTERNAL_STORAGE",
+                    "android.permission.READ_SYNC_STATS",
+                    "android.permission.WRITE_EXTERNAL_STORAGE",
+                    "android.permission.INTERNET",
+                    "android.permission.REQUEST_DELETE_PACKAGES",
+                    "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+                    "android.permission.ACCESS_NETWORK_STATE",
+                    "android.permission.REQUEST_INSTALL_PACKAGES",
+                    "android.permission.FOREGROUND_SERVICE",
+                    "com.google.android.c2dm.permission.RECEIVE",
+                    "com.google.android.gms.permission.AD_ID",
+                    "android.permission.AUTHENTICATE_ACCOUNTS",
+                    "android.permission.READ_SYNC_SETTINGS"
+                ],
+                "suspicious_permissions": {
+                    "HIGH_RISK": {
+                        "android.permission.INSTALL_PACKAGES": "Allows an application to install new or updated packages.",
+                        "android.permission.WRITE_EXTERNAL_STORAGE": "Allows an application to write to external storage.",
+                        "android.permission.CAMERA": "Required to be able to access the camera device."
+                    },
+                    "MEDIUM_RISK": {
+                        "android.permission.GET_ACCOUNTS": "Allows access to the list of accounts in the Accounts Service.",
+                        "android.permission.RECEIVE_BOOT_COMPLETED": "Allows an application to receive the ACTION_BOOT_COMPLETED that is broadcast after the system finishes booting.",
+                        "android.permission.INTERNET": "Allows applications to open network sockets."
+                    }
+                }
+            },
+            "components": {
+                "counts": {
+                    "activities": 11,
+                    "services": 19,
+                    "receivers": 19,
+                    "providers": 9
+                },
+                "all_components": {
+                    "activities": [
+                        "com.facebook.CustomTabMainActivity",
+                        "com.facebook.CustomTabActivity",
+                        "com.google.android.gms.ads.AdActivity",
+                        "com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+                        "cm.aptoide.pt.DeepLinkIntentReceiver",
+                        "com.google.android.gms.common.api.GoogleApiActivity",
+                        "cm.aptoide.pt.wallet.WalletInstallActivity",
+                        "cm.aptoide.pt.account.view.LoginActivity",
+                        "com.facebook.FacebookActivity",
+                        "cm.aptoide.aptoideviews.base.MockActivity",
+                        "cm.aptoide.pt.view.MainActivity"
+                    ],
+                    "services": [
+                        "com.google.android.gms.measurement.AppMeasurementJobService",
+                        "cm.aptoide.pt.account.AccountAuthenticatorService",
+                        "cm.aptoide.pt.AptoideFirebaseNotificationService",
+                        "cm.aptoide.pt.notification.PullingContentService",
+                        "com.google.android.gms.measurement.AppMeasurementService",
+                        "androidx.work.impl.background.systemalarm.SystemAlarmService",
+                        "androidx.work.impl.background.systemjob.SystemJobService",
+                        "androidx.work.impl.foreground.SystemForegroundService",
+                        "com.google.android.gms.auth.api.signin.RevocationBoundService",
+                        "androidx.room.MultiInstanceInvalidationService",
+                        "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+                        "cm.aptoide.pt.install.InstalledIntentService",
+                        "com.liulishuo.filedownloader.services.FileDownloadService$SharedMainProcessService",
+                        "com.google.firebase.messaging.FirebaseMessagingService",
+                        "com.liulishuo.filedownloader.services.FileDownloadService$SeparateProcessService",
+                        "com.google.firebase.components.ComponentDiscoveryService",
+                        "com.google.firebase.sessions.SessionLifecycleService",
+                        "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+                        "cm.aptoide.pt.install.DownloadService"
+                    ],
+                    "receivers": [
+                        "androidx.work.impl.background.systemalarm.RescheduleReceiver",
+                        "androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy",
+                        "androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy",
+                        "androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver",
+                        "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+                        "androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver",
+                        "cm.aptoide.pt.install.InstalledBroadcastReceiver",
+                        "cm.aptoide.pt.link.CustomTabNativeReceiver",
+                        "cm.aptoide.pt.install.CheckRootOnBoot",
+                        "cm.aptoide.pt.install.RootInstallNotificationEventReceiver",
+                        "cm.aptoide.pt.widget.SearchWidgetProvider",
+                        "com.google.firebase.iid.FirebaseInstanceIdReceiver",
+                        "com.facebook.CurrentAccessTokenExpirationBroadcastReceiver",
+                        "com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver",
+                        "com.google.android.gms.measurement.AppMeasurementReceiver",
+                        "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+                        "com.google.android.gms.measurement.AppMeasurementInstallReferrerReceiver",
+                        "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy",
+                        "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+                    ],
+                    "providers": [
+                        "com.google.firebase.provider.FirebaseInitProvider",
+                        "com.facebook.internal.FacebookInitProvider",
+                        "io.sentry.android.core.SentryInitProvider",
+                        "io.sentry.android.core.SentryPerformanceProvider",
+                        "com.google.android.gms.ads.MobileAdsInitProvider",
+                        "androidx.lifecycle.ProcessLifecycleOwnerInitializer",
+                        "com.flurry.android.agent.FlurryContentProvider",
+                        "cm.aptoide.pt.toolbox.ToolboxContentProvider",
+                        "androidx.core.content.FileProvider"
+                    ]
+                },
+                "exported_components": {
+                    "activities": [
+                        "cm.aptoide.pt.view.MainActivity",
+                        "com.facebook.CustomTabActivity",
+                        "cm.aptoide.pt.DeepLinkIntentReceiver"
+                    ],
+                    "services": [
+                        "androidx.work.impl.background.systemjob.SystemJobService",
+                        "com.google.android.gms.auth.api.signin.RevocationBoundService"
+                    ],
+                    "receivers": [
+                        "cm.aptoide.pt.install.InstalledBroadcastReceiver",
+                        "cm.aptoide.pt.widget.SearchWidgetProvider",
+                        "com.google.firebase.iid.FirebaseInstanceIdReceiver",
+                        "com.google.android.gms.measurement.AppMeasurementInstallReferrerReceiver",
+                        "androidx.work.impl.diagnostics.DiagnosticsReceiver"
+                    ],
+                    "providers": [
+                        "cm.aptoide.pt.toolbox.ToolboxContentProvider"
+                    ]
+                }
+            }
+        },
+        "code_analysis": {
+            "network": {
+                "hardcoded_urls": [
+                    "http://imgs.aptoide.com",
+                    "http://localhost",
+                    "http://m.aptoide.com",
+                    "http://play.google.com",
+                    "http://pool.img.aptoide.com",
+                    "http://schemas.android.com",
+                    "http://www.example.com",
+                    "http://www.google.com",
+                    "http://www.slf4j.org",
+                    "https://.facebook.com",
+                    "https://89014bfa01a24259b961735ba5eda557",
+                    "https://accounts.google.com",
+                    "https://api.aptoide.com",
+                    "https://api.indicative.com",
+                    "https://app-measurement.com",
+                    "https://aptoide-mmp.aptoide.com",
+                    "https://blog.aptoide.com",
+                    "https://catappult.io",
+                    "https://cdn6.aptoide.com",
+                    "https://csi.gstatic.com",
+                    "https://data.flurry.com",
+                    "https://developers.facebook.com",
+                    "https://diagnostics.rakam.io",
+                    "https://facebook.com",
+                    "https://firebase-settings.crashlytics.com",
+                    "https://firebase.google.com",
+                    "https://github.com",
+                    "https://goo.gl",
+                    "https://google.com",
+                    "https://googleads.g.doubleclick.net",
+                    "https://graph-video.",
+                    "https://graph.",
+                    "https://imasdk.googleapis.com",
+                    "https://impression.appsflyer.com",
+                    "https://issuetracker.google.com",
+                    "https://pagead2.googlesyndication.com",
+                    "https://placeimg.com",
+                    "https://play.google.com",
+                    "https://plus.google.com",
+                    "https://support.google.com",
+                    "https://twitter.com",
+                    "https://webservices.aptoide.com",
+                    "https://ws75-cache.aptoide.com",
+                    "https://ws75-primary.aptoide.com",
+                    "https://ws75.aptoide.com",
+                    "https://www.google.com",
+                    "https://www.googleadservices.com",
+                    "https://www.googleapis.com",
+                    "https://www.instagram.com",
+                    "https://www.tiktok.com",
+                    "https://www.youtube.com"
+                ],
+                "hardcoded_ips": [
+                    "224.0.0.251",
+                    "9.22.5.3"
+                ],
+                "geolocated_ips": {
+                    "224.0.0.251": {
+                        "ip": "224.0.0.251",
+                        "bogon": true
+                    },
+                    "9.22.5.3": {
+                        "ip": "9.22.5.3",
+                        "city": "Durham",
+                        "region": "North Carolina",
+                        "country": "US",
+                        "loc": "36.0512,-78.8577",
+                        "postal": "27709",
+                        "timezone": "America/New_York",
+                        "readme": "https://ipinfo.io/missingauth"
+                    }
+                }
+            },
+            "trackers_detected": [
+                "Firebase",
+                "Flurry",
+                "Google AdMob"
+            ],
+            "suspicious_api_calls": {
+                "Reflection": [
+                    "Ljava/lang/reflect/Method;->invoke"
+                ],
+                "Dynamic Code Loading": [
+                    "Ldalvik/system/DexClassLoader;-><init>"
+                ],
+                "Command Execution": [
+                    "Ljava/lang/Runtime;->exec"
+                ],
+                "Crypto": [
+                    "Ljavax/crypto/Cipher;->getInstance"
+                ]
+            }
+        },
+        "resource_analysis": {
+            "native_libraries": "Could not retrieve native libraries (common in some APKs)."
+        }
+    },
+    {
+        "error": "Invalid or corrupt APK file provided."
+    },
+    {
+        "file_metadata": {
+            "file_name": "Gautam_Bank.apk",
+            "file_size_bytes": 23530166,
+            "analysis_timestamp_utc": "2025-08-31T22:42:37.471505",
+            "hashes": {
+                "md5": "856cdeada93d35856cdf5d13e4279f1e",
+                "sha1": "b5c63a5dcee26f60e70f83b95d6924eb5ec5ee8e",
+                "sha256": "711e9ced110bf8772c254c82fb56a01385903e24559fd718551a45b6823d429e"
+            }
+        },
+        "app_identity": {
+            "package_name": "com.trustbank.gautam",
+            "app_label": "Gautam Bank",
+            "version_code": "1",
+            "version_name": "1.0.0",
+            "min_sdk_version": "24",
+            "target_sdk_version": "34",
+            "main_activity": "com.trustbank.activity.SplashScreenActivity"
+        },
+        "certificate_analysis": {
+            "is_self_signed": true,
+            "fingerprint_sha256": "d3ecd379dca5cc1d6a8486ea9f9fcdd2223cac2abd25831f8bf36669992086b8",
+            "issuer": "CN=Android,OU=Android,O=Google Inc.,L=Mountain View,ST=California,C=US",
+            "subject": "CN=Android,OU=Android,O=Google Inc.,L=Mountain View,ST=California,C=US",
+            "valid_from_utc": "2024-01-19T13:07:02+00:00",
+            "valid_to_utc": "2054-01-19T13:07:02+00:00",
+            "serial_number": 55060614319373454047505539310106548079279149806
+        },
+        "manifest_analysis": {
+            "permissions": {
+                "count": 18,
+                "list": [
+                    "android.permission.WRITE_INTERNAL_STORAGE",
+                    "android.permission.CAMERA",
+                    "android.permission.INTERNET",
+                    "android.permission.ACCESS_WIFI_STATE",
+                    "android.permission.CHANGE_WIFI_STATE",
+                    "android.permission.CONNECTIVITY_CHANGE",
+                    "com.google.android.providers.gsf.permission.READ_GSERVICES",
+                    "android.permission.READ_PHONE_STATE",
+                    "android.permission.FLASHLIGHT",
+                    "android.permission.QUERY_ALL_PACKAGES",
+                    "com.trustbank.sadhnambank.permission.MAPS_RECEIVE",
+                    "android.permission.USE_FINGERPRINT",
+                    "android.permission.ACCESS_COARSE_LOCATION",
+                    "android.permission.CHANGE_NETWORK_STATE",
+                    "android.permission.USE_BIOMETRIC",
+                    "android.permission.ACCESS_FINE_LOCATION",
+                    "android.permission.ACCESS_NETWORK_STATE",
+                    "android.permission.GET_PACKAGE_SIZE"
+                ],
+                "suspicious_permissions": {
+                    "HIGH_RISK": {
+                        "android.permission.ACCESS_FINE_LOCATION": "Allows an app to get precise location.",
+                        "android.permission.CAMERA": "Required to be able to access the camera device."
+                    },
+                    "MEDIUM_RISK": {
+                        "android.permission.READ_PHONE_STATE": "Allows read only access to phone state, including the phone number of the device.",
+                        "android.permission.INTERNET": "Allows applications to open network sockets."
+                    }
+                }
+            },
+            "components": {
+                "counts": {
+                    "activities": 93,
+                    "services": 1,
+                    "receivers": 2,
+                    "providers": 1
+                },
+                "all_components": {
+                    "activities": [
+                        "com.trustbank.activity.NeftTransactionListActivity",
+                        "com.trustbank.activity.NeftTransactionDetailsActivity",
+                        "com.trustbank.activity.WithinBankActivity",
+                        "com.trustbank.activity.LocateAtmsActivity",
+                        "com.trustbank.activity.IMPSTransferToMobile",
+                        "com.trustbank.activity.IMPSTransferToAccount",
+                        "com.trustbank.activity.NEFTTransferToAccount",
+                        "com.trustbank.activity.ContactUsActivity",
+                        "com.trustbank.activity.BranchesActivity",
+                        "com.trustbank.activity.FAQActivity",
+                        "com.trustbank.activity.ManageBeneficiaryActivity",
+                        "com.trustbank.activity.BeneficiaryTypeListActivity",
+                        "com.trustbank.activity.OtpVerificationActivity",
+                        "com.trustbank.activity.AboutUsActivity",
+                        "com.trustbank.maps.MapsActivity",
+                        "com.theartofdev.edmodo.cropper.CropImageActivity",
+                        "com.trustbank.activity.FrmAccountStatement",
+                        "com.trustbank.activity.FrmAccountStatementDetails",
+                        "com.trustbank.activity.BlockDebitCardActivity",
+                        "com.trustbank.activity.BlockDebitCardSwitchActivity",
+                        "com.trustbank.activity.DebitCardPinGenerationActivity",
+                        "com.trustbank.activity.RegisterClientId",
+                        "com.trustbank.activity.ImpsCheckTransactionRequest",
+                        "com.trustbank.util.barcode.BarcodeCaptureActivity",
+                        "com.trustbank.util.barcode.ScannedBarcodeActivity",
+                        "com.trustbank.activity.BBPSTransactionStatusActivity",
+                        "com.trustbank.activity.ComplaintHistoryListActivity",
+                        "com.trustbank.activity.ComplaintHistory",
+                        "com.trustbank.activity.UPICollectActivity",
+                        "com.trustbank.activity.GetQRUPIActivity",
+                        "com.trustbank.activity.UpiQRDisplayActivity",
+                        "com.trustbank.activity.CreateQRUPIActivity",
+                        "androidx.biometric.DeviceCredentialHandlerActivity",
+                        "com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+                        "com.google.android.gms.common.api.GoogleApiActivity",
+                        "com.google.android.play.core.common.PlayCoreDialogWrapperActivity",
+                        "com.trustbank.activity.Cards",
+                        "com.trustbank.activity.AmortizationChartActivity",
+                        "com.trustbank.activity.FdShowActivity",
+                        "com.trustbank.activity.RdFdRecknorActivity",
+                        "com.trustbank.activity.UPIIdToAccountNumberTransacion",
+                        "com.trustbank.activity.MandateCancelActivity",
+                        "com.trustbank.activity.LocateUs",
+                        "com.trustbank.activity.ServiceRequest",
+                        "com.trustbank.activity.NeedHelp",
+                        "com.trustbank.activity.BBPSComplaintRegisterActivity",
+                        "com.trustbank.activity.ComplaintManagementActivity",
+                        "com.trustbank.activity.RegisterComplaintsActivity",
+                        "com.trustbank.activity.DebitCardLimitAtivity",
+                        "com.trustbank.activity.BlockDebitCardSwitchTempActivity",
+                        "com.trustbank.activity.UPIToUPITransactions",
+                        "com.trustbank.activity.AmortizationChartDetailsActivity",
+                        "com.trustbank.activity.FingurePrintActivity",
+                        "com.trustbank.activity.NomineeActivity",
+                        "com.trustbank.activity.UPIActivityMenu",
+                        "com.trustbank.activity.BBPSDisplayBillFetchedDetailsActivity",
+                        "com.trustbank.activity.BBPSCreateDynamicBillPayActivity",
+                        "com.trustbank.activity.BBPSDynamicActivity",
+                        "com.trustbank.activity.BBPSBillerSearchListActivity",
+                        "com.trustbank.activity.BBPSBillerCategoryActivity",
+                        "com.trustbank.activity.StopChequeRequestActivity",
+                        "com.trustbank.activity.ChequeStatusActivity",
+                        "com.trustbank.activity.SelfTransferToAccountActivity",
+                        "com.trustbank.activity.TransactionLimitSubmitActivity",
+                        "com.trustbank.activity.TransactionLimitActivity",
+                        "com.trustbank.activity.ResetTPinActivity",
+                        "com.trustbank.activity.SettingActivity",
+                        "com.trustbank.activity.ChangePINSActivity",
+                        "com.trustbank.activity.TPinActivateActivity",
+                        "com.trustbank.activity.SplashScreenActivity",
+                        "com.trustbank.activity.WelcomeScreen",
+                        "com.trustbank.activity.FrmServer",
+                        "com.trustbank.activity.VerifyMobileNumber",
+                        "com.trustbank.activity.ActivateProfileInfo",
+                        "com.trustbank.activity.PinActivation",
+                        "com.trustbank.activity.LockActivity",
+                        "com.trustbank.activity.MenuActivity",
+                        "com.trustbank.activity.AccountsActivity",
+                        "com.trustbank.activity.AccountDetailsActivity",
+                        "com.trustbank.activity.BalanceEnquiryActivity",
+                        "com.trustbank.activity.BalanceEnquiryCBSActivity",
+                        "com.trustbank.activity.MiniStatementActivity",
+                        "com.trustbank.activity.MiniStatementCBSActivity",
+                        "com.trustbank.activity.ChequebookRequestActivity",
+                        "com.trustbank.activity.StatementRequestActivity",
+                        "com.trustbank.activity.LastFiveImpsTransactionActivity",
+                        "com.trustbank.activity.LastFiveImpsTransactionCBSActivity",
+                        "com.trustbank.activity.ShowMMIDActivity",
+                        "com.trustbank.activity.ShowMMIDCBSActivity",
+                        "com.trustbank.activity.PPSRequestActivity",
+                        "com.trustbank.activity.FrmPPSServiceRequestEnquiry",
+                        "com.trustbank.activity.FrmPPSServiceRequestEnquiryDetails",
+                        "com.trustbank.activity.NeftEnquiryActivity"
+                    ],
+                    "services": [
+                        "com.google.android.gms.auth.api.signin.RevocationBoundService"
+                    ],
+                    "receivers": [
+                        "com.trustbank.receiver.NetworkChangeReceiver",
+                        "com.trustbank.receiver.MySMSBroadcastReceiver"
+                    ],
+                    "providers": [
+                        "androidx.core.content.FileProvider"
+                    ]
+                },
+                "exported_components": {
+                    "activities": [
+                        "com.trustbank.activity.ComplaintManagementActivity",
+                        "com.trustbank.activity.SplashScreenActivity",
+                        "androidx.biometric.DeviceCredentialHandlerActivity"
+                    ],
+                    "services": [
+                        "com.google.android.gms.auth.api.signin.RevocationBoundService"
+                    ],
+                    "receivers": [
+                        "com.trustbank.receiver.MySMSBroadcastReceiver",
+                        "com.trustbank.receiver.NetworkChangeReceiver"
+                    ]
+                }
+            }
+        },
+        "code_analysis": {
+            "network": {
+                "hardcoded_urls": [
+                    "http://schemas.android.com",
+                    "http://www.color.org",
+                    "https://59.95.101.93",
+                    "https://accounts.google.com",
+                    "https://developer.android.com",
+                    "https://plus.google.com",
+                    "https://www.googleapis.com"
+                ],
+                "hardcoded_ips": [
+                    "1.3.14.3",
+                    "1.3.36.3",
+                    "1.3.36.8",
+                    "1.3.6.1",
+                    "1.9.16.1",
+                    "1.9.16.2",
+                    "1.9.16.3",
+                    "1.9.16.5",
+                    "1.9.16.6",
+                    "2.5.29.14",
+                    "2.5.29.15",
+                    "2.5.29.16",
+                    "2.5.29.17",
+                    "2.5.29.18",
+                    "2.5.29.19",
+                    "2.5.29.20",
+                    "2.5.29.21",
+                    "2.5.29.23",
+                    "2.5.29.24",
+                    "2.5.29.27",
+                    "2.5.29.28",
+                    "2.5.29.29",
+                    "2.5.29.30",
+                    "2.5.29.31",
+                    "2.5.29.32",
+                    "2.5.29.33",
+                    "2.5.29.35",
+                    "2.5.29.36",
+                    "2.5.29.37",
+                    "2.5.29.46",
+                    "2.5.29.54",
+                    "2.5.29.55",
+                    "2.5.29.56",
+                    "2.5.29.9",
+                    "2.5.4.10",
+                    "2.5.4.11",
+                    "2.5.4.12",
+                    "2.5.4.15",
+                    "2.5.4.16",
+                    "2.5.4.17",
+                    "2.5.4.20",
+                    "2.5.4.3",
+                    "2.5.4.4",
+                    "2.5.4.41",
+                    "2.5.4.42",
+                    "2.5.4.43",
+                    "2.5.4.44",
+                    "2.5.4.45",
+                    "2.5.4.46",
+                    "2.5.4.5",
+                    "2.5.4.54",
+                    "2.5.4.6",
+                    "2.5.4.65",
+                    "2.5.4.7",
+                    "2.5.4.8",
+                    "2.5.4.9",
+                    "2.5.8.1",
+                    "5.5.7.1",
+                    "5.5.7.9",
+                    "59.95.101.93"
+                ],
+                "geolocated_ips": {
+                    "1.3.14.3": {
+                        "ip": "1.3.14.3",
+                        "city": "Shenzhen",
+                        "region": "Guangdong",
+                        "country": "CN",
+                        "loc": "22.5455,114.0683",
+                        "postal": "518000",
+                        "timezone": "Asia/Shanghai",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "1.3.36.3": {
+                        "ip": "1.3.36.3",
+                        "city": "Shenzhen",
+                        "region": "Guangdong",
+                        "country": "CN",
+                        "loc": "22.5455,114.0683",
+                        "postal": "518000",
+                        "timezone": "Asia/Shanghai",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "1.3.36.8": {
+                        "ip": "1.3.36.8",
+                        "city": "Shenzhen",
+                        "region": "Guangdong",
+                        "country": "CN",
+                        "loc": "22.5455,114.0683",
+                        "postal": "518000",
+                        "timezone": "Asia/Shanghai",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "1.3.6.1": {
+                        "ip": "1.3.6.1",
+                        "city": "Shenzhen",
+                        "region": "Guangdong",
+                        "country": "CN",
+                        "loc": "22.5455,114.0683",
+                        "postal": "518000",
+                        "timezone": "Asia/Shanghai",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "1.9.16.1": {
+                        "ip": "1.9.16.1",
+                        "city": "Kampung Baru Balakong",
+                        "region": "Selangor",
+                        "country": "MY",
+                        "loc": "3.0294,101.7471",
+                        "org": "AS4788 TM TECHNOLOGY SERVICES SDN. BHD.",
+                        "postal": "44110",
+                        "timezone": "Asia/Kuala_Lumpur",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "1.9.16.2": {
+                        "ip": "1.9.16.2",
+                        "city": "Kampung Baru Balakong",
+                        "region": "Selangor",
+                        "country": "MY",
+                        "loc": "3.0294,101.7471",
+                        "org": "AS4788 TM TECHNOLOGY SERVICES SDN. BHD.",
+                        "postal": "44110",
+                        "timezone": "Asia/Kuala_Lumpur",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "1.9.16.3": {
+                        "ip": "1.9.16.3",
+                        "city": "Kampung Baru Balakong",
+                        "region": "Selangor",
+                        "country": "MY",
+                        "loc": "3.0294,101.7471",
+                        "org": "AS4788 TM TECHNOLOGY SERVICES SDN. BHD.",
+                        "postal": "44110",
+                        "timezone": "Asia/Kuala_Lumpur",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "1.9.16.5": {
+                        "ip": "1.9.16.5",
+                        "city": "Kampung Baru Balakong",
+                        "region": "Selangor",
+                        "country": "MY",
+                        "loc": "3.0294,101.7471",
+                        "org": "AS4788 TM TECHNOLOGY SERVICES SDN. BHD.",
+                        "postal": "44110",
+                        "timezone": "Asia/Kuala_Lumpur",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "1.9.16.6": {
+                        "ip": "1.9.16.6",
+                        "city": "Kampung Baru Balakong",
+                        "region": "Selangor",
+                        "country": "MY",
+                        "loc": "3.0294,101.7471",
+                        "org": "AS4788 TM TECHNOLOGY SERVICES SDN. BHD.",
+                        "postal": "44110",
+                        "timezone": "Asia/Kuala_Lumpur",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.14": {
+                        "ip": "2.5.29.14",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.15": {
+                        "ip": "2.5.29.15",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.16": {
+                        "ip": "2.5.29.16",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.17": {
+                        "ip": "2.5.29.17",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.18": {
+                        "ip": "2.5.29.18",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.19": {
+                        "ip": "2.5.29.19",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.20": {
+                        "ip": "2.5.29.20",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.21": {
+                        "ip": "2.5.29.21",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.23": {
+                        "ip": "2.5.29.23",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.24": {
+                        "ip": "2.5.29.24",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.27": {
+                        "ip": "2.5.29.27",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.28": {
+                        "ip": "2.5.29.28",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.29": {
+                        "ip": "2.5.29.29",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.30": {
+                        "ip": "2.5.29.30",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.31": {
+                        "ip": "2.5.29.31",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.32": {
+                        "ip": "2.5.29.32",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.33": {
+                        "ip": "2.5.29.33",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.35": {
+                        "ip": "2.5.29.35",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.36": {
+                        "ip": "2.5.29.36",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.37": {
+                        "ip": "2.5.29.37",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.46": {
+                        "ip": "2.5.29.46",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.54": {
+                        "ip": "2.5.29.54",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.55": {
+                        "ip": "2.5.29.55",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.56": {
+                        "ip": "2.5.29.56",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.29.9": {
+                        "ip": "2.5.29.9",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.4.10": {
+                        "ip": "2.5.4.10",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.4.11": {
+                        "ip": "2.5.4.11",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.4.12": {
+                        "ip": "2.5.4.12",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.4.15": {
+                        "ip": "2.5.4.15",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.4.16": {
+                        "ip": "2.5.4.16",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.4.17": {
+                        "ip": "2.5.4.17",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.4.20": {
+                        "ip": "2.5.4.20",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.4.3": {
+                        "ip": "2.5.4.3",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.4.4": {
+                        "ip": "2.5.4.4",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.4.41": {
+                        "ip": "2.5.4.41",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.4.42": {
+                        "ip": "2.5.4.42",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.4.43": {
+                        "ip": "2.5.4.43",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.4.44": {
+                        "ip": "2.5.4.44",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.4.45": {
+                        "ip": "2.5.4.45",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.4.46": {
+                        "ip": "2.5.4.46",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.4.5": {
+                        "ip": "2.5.4.5",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.4.54": {
+                        "ip": "2.5.4.54",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.4.6": {
+                        "ip": "2.5.4.6",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.4.65": {
+                        "ip": "2.5.4.65",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.4.7": {
+                        "ip": "2.5.4.7",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.4.8": {
+                        "ip": "2.5.4.8",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.4.9": {
+                        "ip": "2.5.4.9",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "2.5.8.1": {
+                        "ip": "2.5.8.1",
+                        "city": "Châtillon",
+                        "region": "Île-de-France",
+                        "country": "FR",
+                        "loc": "48.8024,2.2935",
+                        "org": "AS3215 Orange S.A.",
+                        "postal": "92320",
+                        "timezone": "Europe/Paris",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "5.5.7.1": {
+                        "ip": "5.5.7.1",
+                        "hostname": "dynamic-005-005-007-001.5.5.pool.telefonica.de",
+                        "city": "Munich",
+                        "region": "Bavaria",
+                        "country": "DE",
+                        "loc": "48.1776,11.5169",
+                        "org": "AS6805 Telefonica Germany GmbH & Co.OHG",
+                        "postal": "80992",
+                        "timezone": "Europe/Berlin",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "5.5.7.9": {
+                        "ip": "5.5.7.9",
+                        "hostname": "dynamic-005-005-007-009.5.5.pool.telefonica.de",
+                        "city": "Munich",
+                        "region": "Bavaria",
+                        "country": "DE",
+                        "loc": "48.1776,11.5169",
+                        "org": "AS6805 Telefonica Germany GmbH & Co.OHG",
+                        "postal": "80992",
+                        "timezone": "Europe/Berlin",
+                        "readme": "https://ipinfo.io/missingauth"
+                    },
+                    "59.95.101.93": {
+                        "ip": "59.95.101.93",
+                        "hostname": "static.bb.59.95.101.93.bsnl.in",
+                        "city": "Nagpur",
+                        "region": "Maharashtra",
+                        "country": "IN",
+                        "loc": "21.1463,79.0849",
+                        "org": "AS9829 National Internet Backbone",
+                        "postal": "440003",
+                        "timezone": "Asia/Kolkata",
+                        "readme": "https://ipinfo.io/missingauth"
+                    }
+                }
+            },
+            "trackers_detected": [],
+            "suspicious_api_calls": {
+                "Reflection": [
+                    "Ljava/lang/reflect/Method;->invoke"
+                ],
+                "Command Execution": [
+                    "Ljava/lang/Runtime;->exec"
+                ],
+                "Device Identifiers": [
+                    "Landroid/telephony/TelephonyManager;->getDeviceId"
+                ],
+                "Crypto": [
+                    "Ljavax/crypto/Cipher;->getInstance"
+                ]
+            }
+        },
+        "resource_analysis": {
+            "native_libraries": "Could not retrieve native libraries (common in some APKs)."
+        }
+    },
+    {
+        "file_metadata": {
+            "file_name": "indusCC.apk",
+            "file_size_bytes": 9791236,
+            "analysis_timestamp_utc": "2025-08-31T22:43:05.126729",
+            "hashes": {
+                "md5": "07d3ad07a568b385ebbd8d1e37d1dc89",
+                "sha1": "a8a6ead454cfbae35a3f554649c8d233fcf8a9b3",
+                "sha256": "d30345144fb6db6a0bf061d33e65e2ad071c7408acb230f7cb1df7b88c388429"
+            }
+        },
+        "app_identity": {
+            "package_name": "com.lgcylq.jkohjvyijw",
+            "app_label": "Іոԁusіոԁ Crеԁіt Cаrԁ",
+            "version_code": "4",
+            "version_name": "v9.2-25.8.21",
+            "min_sdk_version": "24",
+            "target_sdk_version": "28",
+            "main_activity": null
+        },
+        "certificate_analysis": {
+            "is_self_signed": true,
+            "fingerprint_sha256": "d2d75c7772709f97ceb6a8bdf7d9f312b880335c6fa50ab6f29e07ad810189f2",
+            "issuer": "CN=tQPtic",
+            "subject": "CN=tQPtic",
+            "valid_from_utc": "2025-08-21T05:50:24+00:00",
+            "valid_to_utc": "2035-08-19T05:50:24+00:00",
+            "serial_number": 6054142227357546413
+        },
+        "manifest_analysis": {
+            "permissions": {
+                "count": 10,
+                "list": [
+                    "android.permission.FOREGROUND_SERVICE",
+                    "android.permission.INTERNET",
+                    "android.permission.ACCESS_NETWORK_STATE",
+                    "com.google.android.c2dm.permission.RECEIVE",
+                    "android.permission.QUERY_ALL_PACKAGES",
+                    "android.permission.RECEIVE_BOOT_COMPLETED",
+                    "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+                    "android.permission.WAKE_LOCK",
+                    "android.permission.POST_NOTIFICATIONS",
+                    "android.permission.REQUEST_INSTALL_PACKAGES"
+                ],
+                "suspicious_permissions": {
+                    "MEDIUM_RISK": {
+                        "android.permission.RECEIVE_BOOT_COMPLETED": "Allows an application to receive the ACTION_BOOT_COMPLETED that is broadcast after the system finishes booting.",
+                        "android.permission.INTERNET": "Allows applications to open network sockets."
+                    }
+                }
+            },
+            "components": {
+                "counts": {
+                    "activities": 3,
+                    "services": 6,
+                    "receivers": 4,
+                    "providers": 1
+                },
+                "all_components": {
+                    "activities": [
+                        "com.google.android.gms.common.api.GoogleApiActivity",
+                        "com.lgcylq.jkohjvyijw.MainActivity",
+                        "com.lgcylq.jkohjvyijw.eIUeBYSqdqWhesR"
+                    ],
+                    "services": [
+                        "com.lgcylq.jkohjvyijw.eoxOjYdoGyYYJV",
+                        "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+                        "com.lgcylq.jkohjvyijw.eFbfCvxCndLin",
+                        "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+                        "com.google.firebase.components.ComponentDiscoveryService",
+                        "com.google.firebase.messaging.FirebaseMessagingService"
+                    ],
+                    "receivers": [
+                        "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+                        "com.lgcylq.jkohjvyijw.ePFuzGcZ",
+                        "com.google.firebase.iid.FirebaseInstanceIdReceiver",
+                        "com.lgcylq.jkohjvyijw.edVyBfLrYtKyr"
+                    ],
+                    "providers": [
+                        "com.google.firebase.provider.FirebaseInitProvider"
+                    ]
+                },
+                "exported_components": {
+                    "activities": [
+                        "com.lgcylq.jkohjvyijw.MainActivity"
+                    ],
+                    "services": [
+                        "com.lgcylq.jkohjvyijw.eoxOjYdoGyYYJV"
+                    ],
+                    "receivers": [
+                        "com.lgcylq.jkohjvyijw.ePFuzGcZ",
+                        "com.lgcylq.jkohjvyijw.edVyBfLrYtKyr",
+                        "com.google.firebase.iid.FirebaseInstanceIdReceiver"
+                    ]
+                }
+            }
+        },
+        "code_analysis": {
+            "network": {
+                "hardcoded_urls": [],
+                "hardcoded_ips": [],
+                "geolocated_ips": {}
+            },
+            "trackers_detected": [],
+            "suspicious_api_calls": {
+                "Reflection": [
+                    "Ljava/lang/reflect/Method;->invoke"
+                ]
+            }
+        },
+        "resource_analysis": {
+            "native_libraries": "Could not retrieve native libraries (common in some APKs)."
+        }
+    },
+    {
+        "file_metadata": {
+            "file_name": "jaibook_master.apk",
+            "file_size_bytes": 8807619,
+            "analysis_timestamp_utc": "2025-08-31T22:44:10.987454",
+            "hashes": {
+                "md5": "467c7211e9ca9ab5f1019c4c127a2d4b",
+                "sha1": "5b0ba99ecb524986d3c35449265142bda0a9e725",
+                "sha256": "8ccb822885ab82294d40471c956ad4f2bff77145f745c1dea791307cd80e7a0e"
+            }
+        },
+        "app_identity": {
+            "package_name": "com.master.jaibook",
+            "app_label": "JaiBook Master",
+            "version_code": "23",
+            "version_name": "1.23",
+            "min_sdk_version": "24",
+            "target_sdk_version": "34",
+            "main_activity": "com.master.jaibook.activities.LauncherActivity"
+        },
+        "certificate_analysis": {
+            "is_self_signed": true,
+            "fingerprint_sha256": "8e32860f37ba54179bd3badfcecbf0375a1ee07bf4e00661578f78aef187a772",
+            "issuer": "CN=JaiBook",
+            "subject": "CN=JaiBook",
+            "valid_from_utc": "2023-10-25T14:37:07+00:00",
+            "valid_to_utc": "2048-10-18T14:37:07+00:00",
+            "serial_number": 1
+        },
+        "manifest_analysis": {
+            "permissions": {
+                "count": 14,
+                "list": [
+                    "android.permission.WRITE_EXTERNAL_STORAGE",
+                    "android.permission.INTERNET",
+                    "android.permission.ACCESS_NETWORK_STATE",
+                    "com.google.android.c2dm.permission.RECEIVE",
+                    "android.permission.DISABLE_KEYGUARD",
+                    "android.permission.ACCESS_DOWNLOAD_MANAGER",
+                    "android.permission.VIBRATE",
+                    "com.master.jaibook.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+                    "android.permission.READ_EXTERNAL_STORAGE",
+                    "android.permission.REQUEST_DELETE_PACKAGES",
+                    "android.permission.WAKE_LOCK",
+                    "android.permission.POST_NOTIFICATIONS",
+                    "android.permission.REQUEST_INSTALL_PACKAGES",
+                    "android.permission.BLUETOOTH"
+                ],
+                "suspicious_permissions": {
+                    "HIGH_RISK": {
+                        "android.permission.WRITE_EXTERNAL_STORAGE": "Allows an application to write to external storage."
+                    },
+                    "MEDIUM_RISK": {
+                        "android.permission.INTERNET": "Allows applications to open network sockets."
+                    }
+                }
+            },
+            "components": {
+                "counts": {
+                    "activities": 50,
+                    "services": 7,
+                    "receivers": 5,
+                    "providers": 5
+                },
+                "all_components": {
+                    "activities": [
+                        "com.master.jaibook.activities.DownlineActivity",
+                        "com.master.jaibook.activities.PLStatementActivity",
+                        "com.master.jaibook.activities.AgentPLSummaryActivity",
+                        "com.master.jaibook.activities.PLReportByFDGamesActivity",
+                        "com.master.jaibook.activities.PLReportByMarketActivity",
+                        "com.master.jaibook.activities.LiveBetsActivity",
+                        "com.master.jaibook.activities.PLReportByAgentActivity",
+                        "com.master.jaibook.activities.SettingsActivity",
+                        "com.master.jaibook.activities.DashboardActivity",
+                        "com.master.jaibook.activities.LauncherActivity",
+                        "com.master.jaibook.activities.ManageBannersActivity",
+                        "com.master.jaibook.activities.LoginActivity",
+                        "com.master.jaibook.activities.ManageOffersActivity",
+                        "com.master.jaibook.activities.LoadingActivity",
+                        "com.master.jaibook.activities.AdminUsersListingActivity",
+                        "com.master.jaibook.activities.B2CSummaryActivity",
+                        "com.master.jaibook.activities.OutOfServiceActivity",
+                        "com.master.jaibook.activities.BonusStatementActivity",
+                        "com.master.jaibook.activities.EventManagementActivity",
+                        "com.freshchat.consumer.sdk.activity.ChannelListActivity",
+                        "com.master.jaibook.activities.NetExposureActivity",
+                        "com.freshchat.consumer.sdk.activity.ConversationDetailActivity",
+                        "com.master.jaibook.activities.NotificationsActivity",
+                        "com.freshchat.consumer.sdk.activity.DeeplinkInterstitialActivity",
+                        "com.master.jaibook.activities.OfflineBakingActivity",
+                        "com.freshchat.consumer.sdk.activity.PictureAttachmentActivity",
+                        "com.master.jaibook.activities.TransferActivity",
+                        "com.freshchat.consumer.sdk.activity.CategoryListActivity",
+                        "com.master.jaibook.activities.FDLiveBetsActivity",
+                        "com.freshchat.consumer.sdk.activity.ArticleListActivity",
+                        "com.master.jaibook.activities.LiveUsersActivity",
+                        "com.freshchat.consumer.sdk.activity.ArticleDetailActivity",
+                        "com.master.jaibook.activities.ActivityInfoActivity",
+                        "com.freshchat.consumer.sdk.activity.InterstitialActivity",
+                        "com.master.jaibook.activities.CreditStatementActivity",
+                        "com.freshchat.consumer.sdk.activity.BotFaqDetailsActivity",
+                        "com.master.jaibook.activities.BetListActivity",
+                        "com.freshchat.consumer.sdk.activity.FAQCategoriesActivity",
+                        "com.master.jaibook.activities.BettingPLActivity",
+                        "com.freshchat.consumer.sdk.activity.FAQListActivity",
+                        "com.master.jaibook.activities.FDBettingPLActivity",
+                        "com.freshchat.consumer.sdk.activity.FAQDetailsActivity",
+                        "com.master.jaibook.activities.AccountStatementActivity",
+                        "com.freshchat.consumer.sdk.activity.FAQSearchActivity",
+                        "com.master.jaibook.activities.TransferStatementActivity",
+                        "com.google.android.gms.common.api.GoogleApiActivity",
+                        "com.master.jaibook.activities.LoginHistoryActivity",
+                        "com.master.jaibook.activities.ViewProfileActivity",
+                        "com.master.jaibook.activities.SingleMarketPositionActivity",
+                        "com.master.jaibook.activities.DownlineBalanceInfoActivity"
+                    ],
+                    "services": [
+                        "com.google.firebase.sessions.SessionLifecycleService",
+                        "com.freshchat.consumer.sdk.service.FreshchatService",
+                        "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+                        "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+                        "com.master.jaibook.utility.MyFirebaseMessagingService",
+                        "com.google.firebase.messaging.FirebaseMessagingService",
+                        "com.google.firebase.components.ComponentDiscoveryService"
+                    ],
+                    "receivers": [
+                        "com.freshchat.consumer.sdk.receiver.FreshchatReceiver",
+                        "com.freshchat.consumer.sdk.receiver.FreshchatNetworkChangeReceiver",
+                        "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+                        "androidx.profileinstaller.ProfileInstallReceiver",
+                        "com.google.firebase.iid.FirebaseInstanceIdReceiver"
+                    ],
+                    "providers": [
+                        "androidx.core.content.FileProvider",
+                        "com.freshchat.consumer.sdk.provider.FreshchatInitProvider",
+                        "androidx.startup.InitializationProvider",
+                        "com.squareup.picasso.PicassoProvider",
+                        "com.google.firebase.provider.FirebaseInitProvider"
+                    ]
+                },
+                "exported_components": {
+                    "activities": [
+                        "com.master.jaibook.activities.LauncherActivity"
+                    ],
+                    "receivers": [
+                        "com.google.firebase.iid.FirebaseInstanceIdReceiver",
+                        "androidx.profileinstaller.ProfileInstallReceiver"
+                    ]
+                }
+            }
+        },
+        "code_analysis": {
+            "network": {
+                "hardcoded_urls": [
+                    "http://ns.adobe.com",
+                    "http://schemas.android.com",
+                    "http://www.w3.org",
+                    "https://a40f5ddf8feb.jaibook.com",
+                    "https://aomedia.org",
+                    "https://developer.android.com",
+                    "https://developer.apple.com",
+                    "https://firebase-settings.crashlytics.com",
+                    "https://firebase.google.com",
+                    "https://firebaseinstallations.googleapis.com",
+                    "https://issuetracker.google.com",
+                    "https://wa.me"
+                ],
+                "hardcoded_ips": [],
+                "geolocated_ips": {}
+            },
+            "trackers_detected": [
+                "Firebase"
+            ],
+            "suspicious_api_calls": {
+                "Reflection": [
+                    "Ljava/lang/reflect/Method;->invoke"
+                ],
+                "Command Execution": [
+                    "Ljava/lang/Runtime;->exec"
+                ],
+                "Crypto": [
+                    "Ljavax/crypto/Cipher;->getInstance"
+                ]
+            }
+        },
+        "resource_analysis": {
+            "native_libraries": "Could not retrieve native libraries (common in some APKs)."
+        }
+    },
+    {
+        "error": "Invalid or corrupt APK file provided."
+    }
+]

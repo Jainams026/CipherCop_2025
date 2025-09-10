@@ -1,0 +1,114 @@
+{
+    "file_metadata": {
+        "file_name": "indusCC.apk",
+        "file_size_bytes": 9791236,
+        "analysis_timestamp_utc": "2025-09-01T15:46:20.369191",
+        "hashes": {
+            "md5": "07d3ad07a568b385ebbd8d1e37d1dc89",
+            "sha1": "a8a6ead454cfbae35a3f554649c8d233fcf8a9b3",
+            "sha256": "d30345144fb6db6a0bf061d33e65e2ad071c7408acb230f7cb1df7b88c388429"
+        }
+    },
+    "app_identity": {
+        "package_name": "com.lgcylq.jkohjvyijw",
+        "app_label": "\u0406\u0578\u0501us\u0456\u0578\u0501 Cr\u0435\u0501\u0456t C\u0430r\u0501",
+        "version_code": "4",
+        "version_name": "v9.2-25.8.21",
+        "min_sdk_version": "24",
+        "target_sdk_version": "28",
+        "main_activity": null
+    },
+    "certificate_analysis": {
+        "is_self_signed": true,
+        "fingerprint_sha256": "d2d75c7772709f97ceb6a8bdf7d9f312b880335c6fa50ab6f29e07ad810189f2",
+        "issuer": "CN=tQPtic",
+        "subject": "CN=tQPtic",
+        "valid_from_utc": "2025-08-21T05:50:24+00:00",
+        "valid_to_utc": "2035-08-19T05:50:24+00:00",
+        "serial_number": 6054142227357546413
+    },
+    "manifest_analysis": {
+        "permissions": {
+            "count": 10,
+            "list": [
+                "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+                "android.permission.QUERY_ALL_PACKAGES",
+                "android.permission.RECEIVE_BOOT_COMPLETED",
+                "android.permission.FOREGROUND_SERVICE",
+                "android.permission.WAKE_LOCK",
+                "android.permission.POST_NOTIFICATIONS",
+                "android.permission.INTERNET",
+                "android.permission.REQUEST_INSTALL_PACKAGES",
+                "android.permission.ACCESS_NETWORK_STATE",
+                "com.google.android.c2dm.permission.RECEIVE"
+            ],
+            "suspicious_permissions": {
+                "MEDIUM_RISK": {
+                    "android.permission.RECEIVE_BOOT_COMPLETED": "Allows an application to receive the ACTION_BOOT_COMPLETED that is broadcast after the system finishes booting.",
+                    "android.permission.INTERNET": "Allows applications to open network sockets."
+                }
+            }
+        },
+        "components": {
+            "counts": {
+                "activities": 3,
+                "services": 6,
+                "receivers": 4,
+                "providers": 1
+            },
+            "all_components": {
+                "activities": [
+                    "com.lgcylq.jkohjvyijw.MainActivity",
+                    "com.lgcylq.jkohjvyijw.eIUeBYSqdqWhesR",
+                    "com.google.android.gms.common.api.GoogleApiActivity"
+                ],
+                "services": [
+                    "com.lgcylq.jkohjvyijw.eoxOjYdoGyYYJV",
+                    "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+                    "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+                    "com.google.firebase.components.ComponentDiscoveryService",
+                    "com.google.firebase.messaging.FirebaseMessagingService",
+                    "com.lgcylq.jkohjvyijw.eFbfCvxCndLin"
+                ],
+                "receivers": [
+                    "com.google.firebase.iid.FirebaseInstanceIdReceiver",
+                    "com.lgcylq.jkohjvyijw.edVyBfLrYtKyr",
+                    "com.lgcylq.jkohjvyijw.ePFuzGcZ",
+                    "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+                ],
+                "providers": [
+                    "com.google.firebase.provider.FirebaseInitProvider"
+                ]
+            },
+            "exported_components": {
+                "activities": [
+                    "com.lgcylq.jkohjvyijw.MainActivity"
+                ],
+                "services": [
+                    "com.lgcylq.jkohjvyijw.eoxOjYdoGyYYJV"
+                ],
+                "receivers": [
+                    "com.lgcylq.jkohjvyijw.ePFuzGcZ",
+                    "com.lgcylq.jkohjvyijw.edVyBfLrYtKyr",
+                    "com.google.firebase.iid.FirebaseInstanceIdReceiver"
+                ]
+            }
+        }
+    },
+    "code_analysis": {
+        "network": {
+            "hardcoded_urls": [],
+            "hardcoded_ips": [],
+            "geolocated_ips": {}
+        },
+        "trackers_detected": [],
+        "suspicious_api_calls": {
+            "Reflection": [
+                "Ljava/lang/reflect/Method;->invoke"
+            ]
+        }
+    },
+    "resource_analysis": {
+        "native_libraries": "Could not retrieve native libraries (common in some APKs)."
+    }
+}

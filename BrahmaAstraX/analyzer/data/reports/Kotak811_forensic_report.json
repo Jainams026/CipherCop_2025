@@ -1,0 +1,290 @@
+{
+    "file_metadata": {
+        "file_name": "Kotak811.apk",
+        "file_size_bytes": 110571132,
+        "analysis_timestamp_utc": "2025-09-01T04:28:35.585877",
+        "hashes": {
+            "md5": "0429c17ed751cb6ae2b31df90d7e0faf",
+            "sha1": "332c99aded7eac36a2805039f080b9b515c02ae4",
+            "sha256": "b9ecf127d6e2cefaf291db63cec4c231351cca1e82d8cf8a06f7c5750b275233"
+        }
+    },
+    "app_identity": {
+        "package_name": "com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge",
+        "app_label": "Kotak811",
+        "version_code": "376",
+        "version_name": "3.7.6",
+        "min_sdk_version": "26",
+        "target_sdk_version": "34",
+        "main_activity": "com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge.MainActivity"
+    },
+    "certificate_analysis": {
+        "is_self_signed": true,
+        "fingerprint_sha256": "2d3326a8a6efba13cc7f20f00fe3f0992ae0c7474eec846361cd0d902fd7c9f9",
+        "issuer": "CN=Android,OU=Android,O=Google Inc.,L=Mountain View,ST=California,C=US",
+        "subject": "CN=Android,OU=Android,O=Google Inc.,L=Mountain View,ST=California,C=US",
+        "valid_from_utc": "2023-04-24T22:38:44+00:00",
+        "valid_to_utc": "2053-04-24T22:38:44+00:00",
+        "serial_number": 1346772925437087323984436359585069742260936101704
+    },
+    "manifest_analysis": {
+        "permissions": {
+            "count": 38,
+            "list": [
+                "android.permission.MODIFY_AUDIO_SETTINGS",
+                "android.permission.SCHEDULE_EXACT_ALARM",
+                "android.permission.GET_ACCOUNTS",
+                "com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge.deveventspermission",
+                "android.permission.RECORD_AUDIO",
+                "android.permission.WRITE_EXTERNAL_STORAGE",
+                "android.permission.ACCESS_NETWORK_STATE",
+                "android.permission.USE_BIOMETRIC",
+                "com.google.android.gms.permission.AD_ID",
+                "android.permission.READ_CONTACTS",
+                "com.android.vending.CHECK_LICENSE",
+                "android.permission.HIGH_SAMPLING_RATE_SENSORS",
+                "android.permission.CAMERA",
+                "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+                "com.android.launcher.permission.INSTALL_SHORTCUT",
+                "android.permission.ACCESS_NOTIFICATION_POLICY",
+                "android.permission.READ_EXTERNAL_STORAGE",
+                "android.permission.DETECT_SCREEN_CAPTURE",
+                "com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+                "android.permission.RECEIVE_BOOT_COMPLETED",
+                "android.permission.ACCESS_WIFI_STATE",
+                "android.permission.SEND_SMS",
+                "android.permission.ACCESS_COARSE_UPDATES",
+                "android.permission.READ_SMS",
+                "android.permission.FOREGROUND_SERVICE",
+                "android.permission.READ_PHONE_STATE",
+                "android.permission.ACCESS_FINE_LOCATION",
+                "android.permission.USE_FINGERPRINT",
+                "com.google.android.c2dm.permission.RECEIVE",
+                "android.permission.ACCESS_COARSE_LOCATION",
+                "android.permission.VIBRATE",
+                "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+                "android.permission.ACCESS_ADSERVICES_AD_ID",
+                "android.permission.QUERY_ALL_PACKAGES",
+                "android.permission.BROADCAST_CLOSE_SYSTEM_DIALOGS",
+                "android.permission.POST_NOTIFICATIONS",
+                "android.permission.INTERNET",
+                "android.permission.WAKE_LOCK"
+            ],
+            "suspicious_permissions": {
+                "HIGH_RISK": {
+                    "android.permission.SEND_SMS": "Allows an application to send SMS messages.",
+                    "android.permission.READ_CONTACTS": "Allows an application to read the user's contacts data.",
+                    "android.permission.WRITE_EXTERNAL_STORAGE": "Allows an application to write to external storage.",
+                    "android.permission.ACCESS_FINE_LOCATION": "Allows an app to get precise location.",
+                    "android.permission.RECORD_AUDIO": "Allows an application to record audio.",
+                    "android.permission.CAMERA": "Required to be able to access the camera device."
+                },
+                "MEDIUM_RISK": {
+                    "android.permission.GET_ACCOUNTS": "Allows access to the list of accounts in the Accounts Service.",
+                    "android.permission.READ_PHONE_STATE": "Allows read only access to phone state, including the phone number of the device.",
+                    "android.permission.RECEIVE_BOOT_COMPLETED": "Allows an application to receive the ACTION_BOOT_COMPLETED that is broadcast after the system finishes booting.",
+                    "android.permission.INTERNET": "Allows applications to open network sockets."
+                }
+            }
+        },
+        "components": {
+            "counts": {
+                "activities": 10,
+                "services": 19,
+                "receivers": 20,
+                "providers": 12
+            },
+            "all_components": {
+                "activities": [
+                    "com.clevertap.android.sdk.InAppNotificationActivity",
+                    "com.razorpay.MagicXActivity",
+                    "com.google.android.play.core.common.PlayCoreDialogWrapperActivity",
+                    "com.proyecto26.inappbrowser.ChromeTabsManagerActivity",
+                    "com.google.android.gms.common.api.GoogleApiActivity",
+                    "app.notifee.core.NotificationReceiverActivity",
+                    "com.razorpay.CheckoutActivity",
+                    "com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge.MainActivity",
+                    "com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+                    "com.clevertap.android.sdk.inbox.CTInboxActivity"
+                ],
+                "services": [
+                    "io.invertase.firebase.messaging.ReactNativeFirebaseMessagingService",
+                    "app.notifee.core.ForegroundService",
+                    "com.google.mlkit.common.internal.MlKitComponentDiscoveryService",
+                    "com.google.firebase.sessions.SessionLifecycleService",
+                    "com.google.firebase.components.ComponentDiscoveryService",
+                    "androidx.room.MultiInstanceInvalidationService",
+                    "io.invertase.firebase.messaging.ReactNativeFirebaseMessagingHeadlessService",
+                    "androidx.work.impl.background.systemalarm.SystemAlarmService",
+                    "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+                    "app.notifee.core.ReceiverService",
+                    "com.google.firebase.messaging.FirebaseMessagingService",
+                    "androidx.work.impl.background.systemjob.SystemJobService",
+                    "androidx.work.impl.foreground.SystemForegroundService",
+                    "com.clevertap.android.sdk.pushnotification.fcm.FcmMessageListenerService",
+                    "com.google.android.gms.measurement.AppMeasurementService",
+                    "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+                    "com.google.android.gms.measurement.AppMeasurementJobService",
+                    "com.google.android.gms.auth.api.signin.RevocationBoundService",
+                    "androidx.camera.core.impl.MetadataHolderService"
+                ],
+                "receivers": [
+                    "androidx.profileinstaller.ProfileInstallReceiver",
+                    "androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy",
+                    "app.notifee.core.RebootBroadcastReceiver",
+                    "io.invertase.firebase.messaging.ReactNativeFirebaseMessagingReceiver",
+                    "PjJd.DjbY.sqfa",
+                    "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+                    "com.clevertap.android.sdk.pushnotification.CTPushNotificationReceiver",
+                    "com.clevertap.android.sdk.pushnotification.fcm.CTFirebaseMessagingReceiver",
+                    "androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver",
+                    "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy",
+                    "app.notifee.core.NotificationAlarmReceiver",
+                    "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy",
+                    "app.notifee.core.AlarmPermissionBroadcastReceiver",
+                    "app.notifee.core.BlockStateBroadcastReceiver",
+                    "androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy",
+                    "androidx.work.impl.background.systemalarm.RescheduleReceiver",
+                    "androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver",
+                    "com.google.firebase.iid.FirebaseInstanceIdReceiver",
+                    "com.google.android.gms.measurement.AppMeasurementReceiver",
+                    "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+                ],
+                "providers": [
+                    "io.invertase.notifee.NotifeeInitProvider",
+                    "androidx.startup.InitializationProvider",
+                    "io.sentry.android.core.SentryInitProvider",
+                    "io.invertase.firebase.crashlytics.ReactNativeFirebaseCrashlyticsInitProvider",
+                    "com.reactnativecommunity.webview.RNCWebViewFileProvider",
+                    "com.google.mlkit.common.internal.MlKitInitProvider",
+                    "io.invertase.firebase.app.ReactNativeFirebaseAppInitProvider",
+                    "com.imagepicker.ImagePickerProvider",
+                    "cl.json.RNShareFileProvider",
+                    "io.sentry.android.core.SentryPerformanceProvider",
+                    "com.google.firebase.provider.FirebaseInitProvider",
+                    "com.RNFetchBlob.Utils.FileProvider"
+                ]
+            },
+            "exported_components": {
+                "activities": [
+                    "com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge.MainActivity",
+                    "app.notifee.core.NotificationReceiverActivity"
+                ],
+                "services": [
+                    "com.clevertap.android.sdk.pushnotification.fcm.FcmMessageListenerService",
+                    "androidx.work.impl.background.systemjob.SystemJobService",
+                    "com.google.android.gms.auth.api.signin.RevocationBoundService"
+                ],
+                "receivers": [
+                    "io.invertase.firebase.messaging.ReactNativeFirebaseMessagingReceiver",
+                    "com.clevertap.android.sdk.pushnotification.fcm.CTFirebaseMessagingReceiver",
+                    "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+                    "com.google.firebase.iid.FirebaseInstanceIdReceiver",
+                    "androidx.profileinstaller.ProfileInstallReceiver",
+                    "app.notifee.core.AlarmPermissionBroadcastReceiver",
+                    "PjJd.DjbY.sqfa"
+                ]
+            }
+        }
+    },
+    "code_analysis": {
+        "network": {
+            "hardcoded_urls": [
+                "http://10.0.2.2",
+                "http://apache.org",
+                "http://cipa.jp",
+                "http://iptc.org",
+                "http://javax.xml.XMLConstants",
+                "http://localhost",
+                "http://ns.adobe.com",
+                "http://ns.useplus.org",
+                "http://purl.org",
+                "http://schemas.android.com",
+                "http://static.wizrocket.com",
+                "http://www.aiim.org",
+                "http://www.android.com",
+                "http://www.npes.org",
+                "http://www.w3.org",
+                "http://xerces.apache.org",
+                "http://xml.org",
+                "https://accounts.google.com",
+                "https://api.mixpanel.com",
+                "https://api.razorpay.com",
+                "https://app-measurement.com",
+                "https://approvals-api.getsimpl.com",
+                "https://cdn.razorpay.com",
+                "https://checkout.razorpay.com",
+                "https://cloud.google.com",
+                "https://console.firebase.google.com",
+                "https://developer.android.com",
+                "https://docs.swmansion.com",
+                "https://drewnoakes.com",
+                "https://firebase-settings.crashlytics.com",
+                "https://firebase.google.com",
+                "https://firebaseremoteconfig.googleapis.com",
+                "https://firebaseremoteconfigrealtime.googleapis.com",
+                "https://github.com",
+                "https://goo.gl",
+                "https://google.com",
+                "https://issuetracker.google.com",
+                "https://lumberjack-metrics.razorpay.com",
+                "https://mvnrepository.com",
+                "https://notifee.app",
+                "https://pagead2.googlesyndication.com",
+                "https://pinterest.com",
+                "https://play.google.com",
+                "https://plus.google.com",
+                "https://raw.githubusercontent.com",
+                "https://razorpay.com",
+                "https://twitter.com",
+                "https://www.example.com",
+                "https://www.facebook.com",
+                "https://www.google.com",
+                "https://www.googleadservices.com",
+                "https://www.googleapis.com"
+            ],
+            "hardcoded_ips": [
+                "3.9.1.443",
+                "6.2.1.0"
+            ],
+            "geolocated_ips": {
+                "3.9.1.443": {
+                    "error": "Geolocation request failed: 404 Client Error: Not Found for url: https://ipinfo.io/3.9.1.443/json"
+                },
+                "6.2.1.0": {
+                    "ip": "6.2.1.0",
+                    "city": "Yuma",
+                    "region": "Arizona",
+                    "country": "US",
+                    "loc": "32.7253,-114.6244",
+                    "org": "AS668 DoD Network Information Center",
+                    "postal": "85369",
+                    "timezone": "America/Phoenix",
+                    "readme": "https://ipinfo.io/missingauth"
+                }
+            }
+        },
+        "trackers_detected": [
+            "Firebase",
+            "Google AdMob"
+        ],
+        "suspicious_api_calls": {
+            "Reflection": [
+                "Ljava/lang/reflect/Method;->invoke"
+            ],
+            "Command Execution": [
+                "Ljava/lang/Runtime;->exec"
+            ],
+            "Device Identifiers": [
+                "Landroid/telephony/TelephonyManager;->getDeviceId",
+                "Landroid/telephony/TelephonyManager;->getSubscriberId"
+            ],
+            "Crypto": [
+                "Ljavax/crypto/Cipher;->getInstance"
+            ]
+        }
+    },
+    "resource_analysis": {
+        "native_libraries": "Could not retrieve native libraries (common in some APKs)."
+    }
+}

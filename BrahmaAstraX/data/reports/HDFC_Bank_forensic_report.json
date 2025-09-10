@@ -1,0 +1,272 @@
+{
+    "file_metadata": {
+        "file_name": "HDFC_Bank.apk",
+        "file_size_bytes": 87575534,
+        "analysis_timestamp_utc": "2025-09-09T21:21:48.875662",
+        "hashes": {
+            "md5": "3ea524f630db530247ac8a00d22b562d",
+            "sha1": "ded168e60c13cfd2b0f932058f054f2e78307345",
+            "sha256": "6af58c97a5101c67d7cd8b38d88db05cb21822da5b04432674d4905273b548d3"
+        }
+    },
+    "app_identity": {
+        "package_name": "com.snapwork.hdfc",
+        "app_label": "HDFC Bank",
+        "version_code": "308",
+        "version_name": "11.3.2",
+        "min_sdk_version": "28",
+        "target_sdk_version": "34",
+        "main_activity": "com.snapwork.hdfc.launcher_d88b5c5194763f71a0b9000b2167d32df77bd19df2fb186232ee9b3ce115458a"
+    },
+    "certificate_analysis": {
+        "is_self_signed": true,
+        "fingerprint_sha256": "82b9061e55cc897c167538138dbe69f9b2bfd92d1abd42cecc166aa42b321fd9",
+        "issuer": "CN=HDFC Bank,OU=IT,O=Snapwork,L=Mumbai,ST=MH,C=91",
+        "subject": "CN=HDFC Bank,OU=IT,O=Snapwork,L=Mumbai,ST=MH,C=91",
+        "valid_from_utc": "2012-07-19T07:13:45+00:00",
+        "valid_to_utc": "2037-07-13T07:13:45+00:00",
+        "serial_number": 1342682025
+    },
+    "manifest_analysis": {
+        "permissions": {
+            "count": 33,
+            "list": [
+                "android.permission.FOREGROUND_SERVICE",
+                "android.permission.REORDER_TASKS",
+                "android.permission.WRITE_EXTERNAL_STORAGE",
+                "android.permission.RECEIVE_SMS",
+                "com.google.android.c2dm.permission.RECEIVE",
+                "com.google.android.gms.permission.AD_ID",
+                "android.permission.USE_FINGERPRINT",
+                "android.permission.READ_MEDIA_IMAGES",
+                "android.permission.READ_PHONE_STATE",
+                "android.permission.READ_CONTACTS",
+                "com.snapwork.hdfc.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+                "android.permission.ACCESS_NETWORK_STATE",
+                "android.permission.USE_BIOMETRIC",
+                "android.permission.CALL_PHONE",
+                "android.permission.RECEIVE_BOOT_COMPLETED",
+                "android.permission.READ_SMS",
+                "android.permission.MODIFY_AUDIO_SETTINGS",
+                "android.permission.INTERNET",
+                "android.permission.CAMERA",
+                "android.permission.CHANGE_WIFI_STATE",
+                "android.permission.WAKE_LOCK",
+                "android.permission.SEND_SMS",
+                "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
+                "android.permission.READ_EXTERNAL_STORAGE",
+                "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+                "android.permission.POST_NOTIFICATIONS",
+                "android.permission.VIBRATE",
+                "android.permission.ACCESS_COARSE_LOCATION",
+                "android.permission.ACCESS_WIFI_STATE",
+                "android.permission.ACCESS_FINE_LOCATION",
+                "android.permission.RECORD_AUDIO",
+                "android.permission.QUERY_ALL_PACKAGES",
+                "android.permission.CHANGE_NETWORK_STATE"
+            ],
+            "suspicious_permissions": {
+                "HIGH_RISK": {
+                    "android.permission.SEND_SMS": "Allows an application to send SMS messages.",
+                    "android.permission.CALL_PHONE": "Allows an application to initiate a phone call without going through the Dialer user interface.",
+                    "android.permission.READ_CONTACTS": "Allows an application to read the user's contacts data.",
+                    "android.permission.WRITE_EXTERNAL_STORAGE": "Allows an application to write to external storage.",
+                    "android.permission.ACCESS_FINE_LOCATION": "Allows an app to get precise location.",
+                    "android.permission.RECORD_AUDIO": "Allows an application to record audio.",
+                    "android.permission.CAMERA": "Required to be able to access the camera device."
+                },
+                "MEDIUM_RISK": {
+                    "android.permission.READ_PHONE_STATE": "Allows read only access to phone state, including the phone number of the device.",
+                    "android.permission.RECEIVE_BOOT_COMPLETED": "Allows an application to receive the ACTION_BOOT_COMPLETED that is broadcast after the system finishes booting.",
+                    "android.permission.INTERNET": "Allows applications to open network sockets."
+                }
+            }
+        },
+        "components": {
+            "counts": {
+                "activities": 23,
+                "services": 30,
+                "receivers": 21,
+                "providers": 7
+            },
+            "all_components": {
+                "activities": [
+                    "com.enstage.wibmo.sdk.inapp.InAppBrowserActivity",
+                    "jfnmqbyj.D",
+                    "com.hdfc.retail.netbanking.ActivityWelcome",
+                    "com.hdfc.retail.netbanking.mfa.ui.AppUpgradeActivity",
+                    "com.hdfc.retail.netbanking.DrawerActivity",
+                    "com.google.android.gms.common.api.GoogleApiActivity",
+                    "com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+                    "org.npci.upi.security.pinactivitycomponent.GetCredential",
+                    "com.lookout.appssecurity.runtime.RuntimeConfigActivity",
+                    "com.hdfc.retail.netbanking.mpassbook.MPBookDrawerActivity",
+                    "com.hdfc.retail.netbanking.BlankActivity",
+                    "com.hdfc.retail.netbanking.LoginActivity",
+                    "com.hdfc.retail.netbanking.PolicyViolation",
+                    "com.hdfc.retail.netbanking.InappLoadURL",
+                    "com.hdfc.retail.netbanking.HDFCBank",
+                    "com.hdfc.retail.netbanking.ImageCropActivity",
+                    "com.hdfc.retail.netbanking.upi.UpiDrawerActivity",
+                    "com.mgs.uisdk.FORMainActivity",
+                    "com.hdfc.retail.netbanking.ChangeQAPActivity",
+                    "com.hdfc.retail.netbanking.ChangePasswordActivity",
+                    "m.z1.widget.Container",
+                    "com.hdfc.retail.netbanking.HDFCBaseActivity",
+                    "com.hdfc.retail.netbanking.CheckFingerprintId"
+                ],
+                "services": [
+                    "com.hdfc.retail.netbanking.services.HDFCFirebaseMessagingService",
+                    "com.lookout.networksecurity.internal.NetworkSecurityService",
+                    "com.hdfc.retail.netbanking.services.IsAliveService",
+                    "org.npci.upi.security.pinactivitycomponent.CLRemoteServiceImpl",
+                    "com.lookout.plugin.servicerelay.internal.ServiceRelayService",
+                    "com.lookout.acron.scheduler.internal.SchedulerBrokerIntentService",
+                    "jfnmqbyj.an",
+                    "com.google.firebase.messaging.FirebaseMessagingService",
+                    "com.firebase.jobdispatcher.GooglePlayReceiver",
+                    "androidx.room.MultiInstanceInvalidationService",
+                    "com.google.firebase.components.ComponentDiscoveryService",
+                    "com.lookout.rootdetectioncore.internal.processdetection.IsolatedProcessRootDetectionService",
+                    "com.lookout.appssecurity.security.InstallReceiverService",
+                    "jfnmqbyj.y",
+                    "androidx.camera.core.impl.MetadataHolderService",
+                    "com.google.mlkit.common.internal.MlKitComponentDiscoveryService",
+                    "jfnmqbyj.Y",
+                    "com.lookout.newsroom.telemetry.TelemetryServiceDispatcher",
+                    "com.google.android.gms.measurement.AppMeasurementJobService",
+                    "com.lookout.micropushcommandcore.MicropushCommandFetcherService",
+                    "com.google.android.gms.measurement.AppMeasurementService",
+                    "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+                    "com.lookout.acron.scheduler.internal.LollipopJobService",
+                    "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+                    "com.google.android.gms.auth.api.signin.RevocationBoundService",
+                    "androidx.work.impl.foreground.SystemForegroundService",
+                    "androidx.work.impl.background.gcm.WorkManagerGcmService",
+                    "androidx.work.impl.background.systemjob.SystemJobService",
+                    "androidx.work.impl.background.systemalarm.SystemAlarmService",
+                    "com.lookout.appssecurity.security.warning.WarningService"
+                ],
+                "receivers": [
+                    "com.hdfc.retail.netbanking.IncomingSms",
+                    "androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy",
+                    "com.lookout.acron.scheduler.internal.SystemBroadcastReceiver",
+                    "com.lookout.sdkdevicesecurity.internal.receiver.UsbStateBroadcastReceiver",
+                    "com.lookout.appssecurity.security.InstallReceiver",
+                    "com.lookout.networksecurity.network.ConnectivityReceiver",
+                    "com.lookout.plugin.servicerelay.internal.ServiceRelayReceiver",
+                    "com.lookout.commonclient.broadcasts.internal.MyPackageReplacedReceiver",
+                    "androidx.work.impl.background.systemalarm.RescheduleReceiver",
+                    "com.google.firebase.iid.FirebaseInstanceIdReceiver",
+                    "androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver",
+                    "com.google.android.gms.measurement.AppMeasurementReceiver",
+                    "com.lookout.acron.scheduler.internal.AlarmReceiver",
+                    "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy",
+                    "androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy",
+                    "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy",
+                    "androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver",
+                    "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+                    "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+                    "androidx.profileinstaller.ProfileInstallReceiver",
+                    "com.lookout.sdkcoresecurity.internal.receivers.DeviceUnlockedBroadcastReceiver"
+                ],
+                "providers": [
+                    "androidx.core.content.FileProvider",
+                    "com.lookout.sdkcoresecurity.internal.SdkCoreSecurityContentProvider",
+                    "com.google.firebase.provider.FirebaseInitProvider",
+                    "com.hdfc.retail.netbanking.utils.PhotoProvider",
+                    "androidx.startup.InitializationProvider",
+                    "com.google.mlkit.common.internal.MlKitInitProvider",
+                    "com.hdfc.retail.netbanking.mpassbook.Database.MPassBookProvider"
+                ]
+            },
+            "exported_components": {
+                "activities": [
+                    "com.hdfc.retail.netbanking.HDFCBank",
+                    "com.hdfc.retail.netbanking.LoginActivity",
+                    "m.z1.widget.Container",
+                    "com.mgs.uisdk.FORMainActivity"
+                ],
+                "services": [
+                    "com.google.firebase.messaging.FirebaseMessagingService",
+                    "com.google.android.gms.auth.api.signin.RevocationBoundService",
+                    "com.lookout.acron.scheduler.internal.LollipopJobService",
+                    "androidx.work.impl.background.systemjob.SystemJobService",
+                    "com.firebase.jobdispatcher.GooglePlayReceiver"
+                ],
+                "receivers": [
+                    "com.hdfc.retail.netbanking.IncomingSms",
+                    "com.google.firebase.iid.FirebaseInstanceIdReceiver",
+                    "com.lookout.acron.scheduler.internal.SystemBroadcastReceiver",
+                    "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+                    "androidx.profileinstaller.ProfileInstallReceiver"
+                ]
+            }
+        }
+    },
+    "code_analysis": {
+        "network": {
+            "hardcoded_urls": [
+                "http://google.com",
+                "http://metadata",
+                "http://metadata.google.internal",
+                "http://ns.adobe.com",
+                "http://schemas.android.com",
+                "http://www.slf4j.org",
+                "https://accounts.google.com",
+                "https://app-measurement.com",
+                "https://cloud.google.com",
+                "https://console.firebase.google.com",
+                "https://developers.google.com",
+                "https://firebase-settings.crashlytics.com",
+                "https://firebase.google.com",
+                "https://firebaseremoteconfig.googleapis.com",
+                "https://github.com",
+                "https://goo.gl",
+                "https://google.com",
+                "https://issuetracker.google.com",
+                "https://login.live.com",
+                "https://login.yahoo.com",
+                "https://new.hdfcbank.com",
+                "https://pagead2.googlesyndication.com",
+                "https://plus.google.com",
+                "https://twitter.com",
+                "https://www.example.com",
+                "https://www.facebook.com",
+                "https://www.firebase.com",
+                "https://www.google.com",
+                "https://www.googleadservices.com",
+                "https://www.googleapis.com",
+                "https://www.linkedin.com",
+                "https://www.paypal.com"
+            ],
+            "hardcoded_ips": [],
+            "geolocated_ips": {}
+        },
+        "trackers_detected": [
+            "Firebase",
+            "Google AdMob"
+        ],
+        "suspicious_api_calls": {
+            "Reflection": [
+                "Ljava/lang/reflect/Method;->invoke"
+            ],
+            "Command Execution": [
+                "Ljava/lang/Runtime;->exec"
+            ],
+            "Device Identifiers": [
+                "Landroid/telephony/TelephonyManager;->getDeviceId",
+                "Landroid/telephony/TelephonyManager;->getSubscriberId"
+            ],
+            "SMS": [
+                "Landroid/telephony/SmsManager;->sendTextMessage"
+            ],
+            "Crypto": [
+                "Ljavax/crypto/Cipher;->getInstance"
+            ]
+        }
+    },
+    "resource_analysis": {
+        "native_libraries": "Could not retrieve native libraries (common in some APKs)."
+    }
+}

@@ -1,0 +1,365 @@
+{
+    "file_metadata": {
+        "file_name": "Authenticator_SafeAuth.apk",
+        "file_size_bytes": 30851059,
+        "analysis_timestamp_utc": "2025-09-06T07:14:30.118722",
+        "hashes": {
+            "md5": "b78d8a83a4dc3b0a2f6c0c5538978950",
+            "sha1": "9c3c11dad81fee98519e6b7e512eaa191ee2b75b",
+            "sha256": "ad628a24cd68f213bbb6d2decf52c2465f1bf58f6a6ce6c8954ff0933ac89052"
+        }
+    },
+    "app_identity": {
+        "package_name": "authenticator.two.factor.authentication.otp",
+        "app_label": "Authenticator SafeAuth",
+        "version_code": "61",
+        "version_name": "1.6.1",
+        "min_sdk_version": "23",
+        "target_sdk_version": "34",
+        "main_activity": "authenticator.two.factor.authentication.otp.ui.activity.SplashActivity"
+    },
+    "certificate_analysis": {
+        "is_self_signed": true,
+        "fingerprint_sha256": "786e7c41fdeeabadb56115bc2db50a5f3db431d6f45c77ca3e90a47cf8a1f984",
+        "issuer": "CN=Android,OU=Android,O=Google Inc.,L=Mountain View,ST=California,C=US",
+        "subject": "CN=Android,OU=Android,O=Google Inc.,L=Mountain View,ST=California,C=US",
+        "valid_from_utc": "2023-06-20T07:15:38+00:00",
+        "valid_to_utc": "2053-06-20T07:15:38+00:00",
+        "serial_number": 1126677316923585329639160399490888426792700951854
+    },
+    "manifest_analysis": {
+        "permissions": {
+            "count": 22,
+            "list": [
+                "android.permission.WRITE_EXTERNAL_STORAGE",
+                "com.google.android.gms.permission.AD_ID",
+                "android.permission.FOREGROUND_SERVICE",
+                "com.android.vending.BILLING",
+                "authenticator.two.factor.authentication.otp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+                "com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA",
+                "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+                "android.permission.WAKE_LOCK",
+                "android.permission.USE_BIOMETRIC",
+                "android.permission.ACCESS_ADSERVICES_CUSTOM_AUDIENCE",
+                "android.permission.ACCESS_ADSERVICES_TOPICS",
+                "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
+                "android.permission.READ_MEDIA_IMAGES",
+                "android.permission.ACCESS_ADSERVICES_AD_ID",
+                "android.permission.ACCESS_NETWORK_STATE",
+                "android.permission.INTERNET",
+                "android.permission.USE_FINGERPRINT",
+                "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+                "android.permission.VIBRATE",
+                "android.permission.CAMERA",
+                "android.permission.READ_EXTERNAL_STORAGE",
+                "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+            ],
+            "suspicious_permissions": {
+                "HIGH_RISK": {
+                    "android.permission.WRITE_EXTERNAL_STORAGE": "Allows an application to write to external storage.",
+                    "android.permission.CAMERA": "Required to be able to access the camera device."
+                },
+                "MEDIUM_RISK": {
+                    "android.permission.INTERNET": "Allows applications to open network sockets."
+                }
+            }
+        },
+        "components": {
+            "counts": {
+                "activities": 84,
+                "services": 15,
+                "receivers": 12,
+                "providers": 8
+            },
+            "all_components": {
+                "activities": [
+                    "authenticator.two.factor.authentication.otp.ui.activity.SubscriptionActivityToSync",
+                    "authenticator.two.factor.authentication.otp.ui.activity.SubscriptionActivityToPhoto",
+                    "authenticator.two.factor.authentication.otp.ui.activity.SubscriptionReviewActivityToEnter",
+                    "authenticator.two.factor.authentication.otp.ui.activity.SubscriptionReviewActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.SubscriptionActivityToImport",
+                    "authenticator.two.factor.authentication.otp.ui.activity.FA2GuideActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.ScanActivityOldUser",
+                    "authenticator.two.factor.authentication.otp.ui.activity.TransparentSubscriptionReviewActivity",
+                    "authenticator.two.factor.authentication.otp.debug.DebugGuideListActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.SubscriptionActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.FAQActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.GuideActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.BlueWhiteAddActivity",
+                    "com.google.firebase.auth.internal.GenericIdpActivity",
+                    "authenticator.two.factor.authentication.otp.debug.DebugActivity",
+                    "com.google.firebase.auth.internal.RecaptchaActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.ScanActivityNewUser",
+                    "authenticator.two.factor.authentication.otp.ui.activity.ManageAccountActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.OpenLoadingActivity",
+                    "com.bytedance.sdk.openadsdk.activity.TTAdActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.CodeCopyDetailActivity",
+                    "authenticator.two.factor.authentication.otp.debug.DebugLoadingActivity",
+                    "authenticator.two.factor.authentication.otp.debug.DebugMaskActivity",
+                    "authenticator.two.factor.authentication.otp.debug.DebugAnimActivity",
+                    "com.bytedance.sdk.openadsdk.activity.TTDelegateActivity",
+                    "authenticator.two.factor.authentication.otp.debug.DebugLottieActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.MainActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.web.AuthWebActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.SubscriptionReviewActivityToPhoto",
+                    "authenticator.two.factor.authentication.otp.ui.activity.GuideLanguageActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.NoWebViewActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.SubscriptionReviewActivityToToImport",
+                    "authenticator.two.factor.authentication.otp.ui.activity.AppLockActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.ImportGuideActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.ManuallyAddActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.ImportPlatformActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.PinUnlockActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.PinChangeActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.PinSetActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.AdLoadingActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.TrialExpiredSubscriptionActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.OpenAdLoadingActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.FeedBackActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.BiometricUnlockActivity",
+                    "com.bytedance.sdk.openadsdk.activity.TTAppOpenAdActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.SplashActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.SubscriptionReviewActivityForStartFlow",
+                    "com.journeyapps.barcodescanner.CaptureActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.SubscriptionReviewActivityToSync",
+                    "com.google.android.gms.ads.AdActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.ImportPasswordActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.SubscriptionActivityForStartFlow",
+                    "com.luck.picture.lib.basic.PictureSelectorTransparentActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.ScanActivityImport",
+                    "com.bytedance.sdk.openadsdk.activity.TTLandingPageActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.PasswordInfoActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.RecentlyDeleteActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.SortActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.SecurityQuestionChangeActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.UpgradeActivity",
+                    "com.luck.picture.lib.basic.PictureSelectorSupporterActivity",
+                    "com.bytedance.sdk.openadsdk.activity.TTWebsiteActivity",
+                    "com.bytedance.sdk.openadsdk.activity.TTInterstitialExpressActivity",
+                    "com.inmobi.ads.rendering.InMobiAdActivity",
+                    "com.facebook.ads.AudienceNetworkActivity",
+                    "com.google.android.play.core.common.PlayCoreDialogWrapperActivity",
+                    "com.android.billingclient.api.ProxyBillingActivityV2",
+                    "com.google.android.gms.ads.OutOfContextTestingActivity",
+                    "com.bytedance.sdk.openadsdk.activity.TTInterstitialActivity",
+                    "com.bytedance.sdk.openadsdk.activity.TTFullScreenExpressVideoActivity",
+                    "com.bytedance.sdk.openadsdk.activity.TTFullScreenVideoActivity",
+                    "com.bytedance.sdk.openadsdk.activity.TTRewardExpressVideoActivity",
+                    "ltd.brilliantapp.core.activity.PolicyActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.SubscriptionActivityToEnter",
+                    "com.android.billingclient.api.ProxyBillingActivity",
+                    "com.google.android.gms.ads.NotificationHandlerActivity",
+                    "com.bytedance.sdk.openadsdk.activity.TTRewardVideoActivity",
+                    "com.bytedance.sdk.openadsdk.activity.TTVideoLandingPageLink2Activity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.ScanActivity",
+                    "com.bytedance.sdk.openadsdk.activity.TTPlayableLandingPageActivity",
+                    "com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.PictureSelectorActivity",
+                    "com.google.android.gms.common.api.GoogleApiActivity",
+                    "authenticator.two.factor.authentication.otp.ui.activity.TransparentSubscriptionActivity"
+                ],
+                "services": [
+                    "com.google.firebase.components.ComponentDiscoveryService",
+                    "com.luck.picture.lib.service.ForegroundService",
+                    "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+                    "com.google.android.gms.measurement.AppMeasurementService",
+                    "com.google.android.gms.auth.api.signin.RevocationBoundService",
+                    "com.google.android.gms.ads.AdService",
+                    "ltd.brilliantapp.core.service.DownloadService",
+                    "com.google.android.gms.measurement.AppMeasurementJobService",
+                    "androidx.work.impl.background.systemalarm.SystemAlarmService",
+                    "androidx.room.MultiInstanceInvalidationService",
+                    "androidx.work.impl.background.systemjob.SystemJobService",
+                    "androidx.work.impl.foreground.SystemForegroundService",
+                    "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+                    "com.bytedance.sdk.openadsdk.multipro.aidl.BinderPoolService",
+                    "authenticator.two.factor.authentication.otp.ui.service.FirebaseSignInService"
+                ],
+                "receivers": [
+                    "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+                    "androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy",
+                    "com.google.android.gms.measurement.AppMeasurementReceiver",
+                    "com.facebook.CurrentAccessTokenExpirationBroadcastReceiver",
+                    "androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver",
+                    "androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver",
+                    "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy",
+                    "androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy",
+                    "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+                    "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy",
+                    "androidx.work.impl.background.systemalarm.RescheduleReceiver",
+                    "com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver"
+                ],
+                "providers": [
+                    "com.google.android.gms.ads.MobileAdsInitProvider",
+                    "com.google.firebase.provider.FirebaseInitProvider",
+                    "com.facebook.ads.AudienceNetworkContentProvider",
+                    "androidx.startup.InitializationProvider",
+                    "com.facebook.internal.FacebookInitProvider",
+                    "com.squareup.picasso.PicassoProvider",
+                    "androidx.core.content.FileProvider",
+                    "com.luck.picture.lib.basic.PictureFileProvider"
+                ]
+            },
+            "exported_components": {
+                "activities": [
+                    "authenticator.two.factor.authentication.otp.ui.activity.SplashActivity",
+                    "com.google.firebase.auth.internal.GenericIdpActivity",
+                    "com.google.firebase.auth.internal.RecaptchaActivity"
+                ],
+                "services": [
+                    "com.google.android.gms.auth.api.signin.RevocationBoundService",
+                    "androidx.work.impl.background.systemjob.SystemJobService"
+                ],
+                "receivers": [
+                    "androidx.work.impl.diagnostics.DiagnosticsReceiver"
+                ]
+            }
+        }
+    },
+    "code_analysis": {
+        "network": {
+            "hardcoded_urls": [
+                "http://g.co",
+                "http://localhost",
+                "http://ns.adobe.com",
+                "http://schemas.android.com",
+                "http://www.example.com",
+                "http://www.google.com",
+                "http://www.w3.org",
+                "http://xmlpull.org",
+                "https://.facebook.com",
+                "https://accounts.google.com",
+                "https://admob-gmats.uc.r.appspot.com",
+                "https://ads.inmobi.com",
+                "https://api16-access-sg.pangle.io",
+                "https://api16-endcard-pack-sg.pangle.io",
+                "https://app-measurement.com",
+                "https://aps-webhandler.appsflyer.com",
+                "https://config.inmobi.com",
+                "https://crash-metrics.sdk.inmobi.com",
+                "https://csi.gstatic.com",
+                "https://developer.android.com",
+                "https://developers.facebook.com",
+                "https://developers.google.com",
+                "https://facebook.com",
+                "https://firebase-settings.crashlytics.com",
+                "https://firebase.google.com",
+                "https://firebaseremoteconfig.googleapis.com",
+                "https://firebaseremoteconfigrealtime.googleapis.com",
+                "https://firebasestorage.googleapis.com",
+                "https://fundingchoicesmessages.google.com",
+                "https://github.com",
+                "https://goo.gl",
+                "https://google.com",
+                "https://googleads.g.doubleclick.net",
+                "https://googlemobileadssdk.page.link",
+                "https://graph-video.",
+                "https://graph.",
+                "https://imasdk.googleapis.com",
+                "https://log-activity.templates.inmobi.com",
+                "https://log-mva.isnssdk.com",
+                "https://log.sgsnssdk.com",
+                "https://p16-sign-sg.tiktokcdn.com",
+                "https://pagead2.googlesyndication.com",
+                "https://pangolin16.isnssdk.com",
+                "https://pangolin16.sgsnssdk.com",
+                "https://play.google.com",
+                "https://plus.google.com",
+                "https://sf16-fe-tos-sg.i18n-pglstatp.com",
+                "https://sf16-scmcdn-sg.ibytedtos.com",
+                "https://sf16-static.i18n-pglstatp.com",
+                "https://sf19-static.i18n-pglstatp.com",
+                "https://spadsync.com",
+                "https://ssdk-sg.pangle.io",
+                "https://ssdk-va.pangle.io",
+                "https://supply.inmobicdn.net",
+                "https://support.google.com",
+                "https://telemetry.sdk.inmobi.com",
+                "https://unif-id.ssp.inmobi.com",
+                "https://www.",
+                "https://www.example.com",
+                "https://www.facebook.com",
+                "https://www.google.com",
+                "https://www.googleadservices.com",
+                "https://www.googleapis.com",
+                "https://www.pangleglobal.com",
+                "https://www.recaptcha.net"
+            ],
+            "hardcoded_ips": [
+                "3.6.0.0",
+                "6.18.0.0",
+                "6.2.0.0",
+                "6.2.0.6"
+            ],
+            "geolocated_ips": {
+                "3.6.0.0": {
+                    "ip": "3.6.0.0",
+                    "hostname": "ec2-3-6-0-0.ap-south-1.compute.amazonaws.com",
+                    "city": "Mumbai",
+                    "region": "Maharashtra",
+                    "country": "IN",
+                    "loc": "19.0728,72.8826",
+                    "org": "AS16509 Amazon.com, Inc.",
+                    "postal": "400017",
+                    "timezone": "Asia/Kolkata",
+                    "readme": "https://ipinfo.io/missingauth"
+                },
+                "6.18.0.0": {
+                    "ip": "6.18.0.0",
+                    "city": "Yuma",
+                    "region": "Arizona",
+                    "country": "US",
+                    "loc": "32.7253,-114.6244",
+                    "org": "AS749 DoD Network Information Center",
+                    "postal": "85369",
+                    "timezone": "America/Phoenix",
+                    "readme": "https://ipinfo.io/missingauth"
+                },
+                "6.2.0.0": {
+                    "ip": "6.2.0.0",
+                    "city": "Yuma",
+                    "region": "Arizona",
+                    "country": "US",
+                    "loc": "32.7253,-114.6244",
+                    "org": "AS668 DoD Network Information Center",
+                    "postal": "85369",
+                    "timezone": "America/Phoenix",
+                    "readme": "https://ipinfo.io/missingauth"
+                },
+                "6.2.0.6": {
+                    "ip": "6.2.0.6",
+                    "city": "Yuma",
+                    "region": "Arizona",
+                    "country": "US",
+                    "loc": "32.7253,-114.6244",
+                    "org": "AS668 DoD Network Information Center",
+                    "postal": "85369",
+                    "timezone": "America/Phoenix",
+                    "readme": "https://ipinfo.io/missingauth"
+                }
+            }
+        },
+        "trackers_detected": [
+            "Facebook Ads",
+            "Firebase",
+            "Google AdMob"
+        ],
+        "suspicious_api_calls": {
+            "Reflection": [
+                "Ljava/lang/reflect/Method;->invoke"
+            ],
+            "Dynamic Code Loading": [
+                "Ldalvik/system/DexClassLoader;-><init>"
+            ],
+            "Command Execution": [
+                "Ljava/lang/Runtime;->exec"
+            ],
+            "Crypto": [
+                "Ljavax/crypto/Cipher;->getInstance"
+            ]
+        }
+    },
+    "resource_analysis": {
+        "native_libraries": "Could not retrieve native libraries (common in some APKs)."
+    }
+}

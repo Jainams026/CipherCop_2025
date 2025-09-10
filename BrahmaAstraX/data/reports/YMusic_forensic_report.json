@@ -1,0 +1,309 @@
+{
+    "file_metadata": {
+        "file_name": "YMusic.apk",
+        "file_size_bytes": 8755934,
+        "analysis_timestamp_utc": "2025-09-06T19:00:29.418761",
+        "hashes": {
+            "md5": "f370c741eef1c4937d0a0bb97d105b46",
+            "sha1": "c807e3cecf0058ca00e65122fced06ef80cb8129",
+            "sha256": "f6faa057d1b2693c15d27529f7fa3f44b7522892a840fba0f79f072cbad8452c"
+        }
+    },
+    "app_identity": {
+        "package_name": "com.kapp.youtube.final",
+        "app_label": "YMusic",
+        "version_code": "4470",
+        "version_name": "3.9.13",
+        "min_sdk_version": "21",
+        "target_sdk_version": "29",
+        "main_activity": "com.kapp.youtube.ui.MainActivity"
+    },
+    "certificate_analysis": {
+        "is_self_signed": true,
+        "fingerprint_sha256": "64e626ab9fe67f8ace594f04d92fe8b1be65b1622129081ccc4af200fdd208cb",
+        "issuer": "CN=Khang NT",
+        "subject": "CN=Khang NT",
+        "valid_from_utc": "2016-11-11T09:05:12+00:00",
+        "valid_to_utc": "2041-11-05T09:05:12+00:00",
+        "serial_number": 418332847
+    },
+    "manifest_analysis": {
+        "permissions": {
+            "count": 19,
+            "list": [
+                "android.permission.QUERY_ALL_PACKAGES",
+                "android.permission.MODIFY_AUDIO_SETTINGS",
+                "android.permission.READ_PHONE_STATE",
+                "com.samsung.android.providers.context.permission.WRITE_USE_APP_FEATURE_SURVEY",
+                "android.permission.ACCESS_WIFI_STATE",
+                "com.google.android.gms.permission.AD_ID",
+                "android.permission.FOREGROUND_SERVICE",
+                "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+                "android.permission.READ_EXTERNAL_STORAGE",
+                "com.google.android.c2dm.permission.RECEIVE",
+                "android.permission.ACCESS_COARSE_LOCATION",
+                "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+                "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+                "android.permission.REQUEST_DELETE_PACKAGES",
+                "android.permission.ACCESS_NETWORK_STATE",
+                "android.permission.INTERNET",
+                "android.permission.WRITE_EXTERNAL_STORAGE",
+                "android.permission.WAKE_LOCK",
+                "android.permission.REQUEST_INSTALL_PACKAGES"
+            ],
+            "suspicious_permissions": {
+                "HIGH_RISK": {
+                    "android.permission.WRITE_EXTERNAL_STORAGE": "Allows an application to write to external storage."
+                },
+                "MEDIUM_RISK": {
+                    "android.permission.READ_PHONE_STATE": "Allows read only access to phone state, including the phone number of the device.",
+                    "android.permission.INTERNET": "Allows applications to open network sockets."
+                }
+            }
+        },
+        "components": {
+            "counts": {
+                "activities": 15,
+                "services": 13,
+                "receivers": 9,
+                "providers": 7
+            },
+            "all_components": {
+                "activities": [
+                    "com.kapp.youtube.ui.yt.download.DownloadOptionTransparentActivity",
+                    "com.applovin.adview.AppLovinFullscreenActivity",
+                    "com.kapp.youtube.ui.yt.download.multiple.MultipleDownloadActivity",
+                    "com.kapp.youtube.DeepLinkActivity",
+                    "com.applovin.sdk.AppLovinWebViewActivity",
+                    "com.kapp.youtube.ui.library.AddToPlaylistActivity",
+                    "cat.ereza.customactivityoncrash.activity.DefaultErrorActivity",
+                    "com.kapp.youtube.ui.hidden.ShareActionHandlerActivity",
+                    "com.kapp.youtube.ui.thanks.TranslatorListActivity",
+                    "com.kapp.youtube.ui.hidden.NoOpActivity",
+                    "com.kapp.youtube.ui.web_view.WebViewActivity",
+                    "com.kapp.youtube.ui.MainActivity",
+                    "com.kapp.youtube.java.screens.preferences.IncludeExcludeFolderActivity",
+                    "com.kapp.youtube.permission.PermissionRequestActivity",
+                    "com.kapp.youtube.ads.ui.NativeBannerActivity"
+                ],
+                "services": [
+                    "com.google.firebase.components.ComponentDiscoveryService",
+                    "com.google.firebase.messaging.FirebaseMessagingService",
+                    "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+                    "com.applovin.impl.adview.activity.FullscreenAdService",
+                    "com.kapp.youtube.notification.MyFirebaseMessagingService",
+                    "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+                    "com.kapp.youtube.player.PlayerService",
+                    "com.google.android.gms.measurement.AppMeasurementJobService",
+                    "com.kapp.youtube.java.services.PluginDownloadService",
+                    "com.kapp.youtube.java.services.TaskManagerService",
+                    "com.applovin.impl.sdk.utils.AppKilledService",
+                    "com.kapp.youtube.pulse.PulseService",
+                    "com.google.android.gms.measurement.AppMeasurementService"
+                ],
+                "receivers": [
+                    "com.kapp.youtube.ui.widget.CompactWidget",
+                    "com.google.android.gms.measurement.AppMeasurementReceiver",
+                    "com.google.firebase.iid.FirebaseInstanceIdReceiver",
+                    "com.kapp.youtube.pulse.PulseBroadcast",
+                    "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+                    "com.kapp.youtube.ui.widget.SquareWidget",
+                    "androidx.media.session.MediaButtonReceiver",
+                    "com.kapp.youtube.ui.widget.WideWidget",
+                    "com.kapp.youtube.ads.PluginBroadcast"
+                ],
+                "providers": [
+                    "com.applovin.sdk.AppLovinInitProvider",
+                    "cat.ereza.customactivityoncrash.provider.CaocInitProvider",
+                    "com.google.firebase.provider.FirebaseInitProvider",
+                    "androidx.startup.InitializationProvider",
+                    "com.kapp.youtube.StartUpContentProvider",
+                    "androidx.core.content.FileProvider",
+                    "com.squareup.picasso.PicassoProvider"
+                ]
+            },
+            "exported_components": {
+                "receivers": [
+                    "androidx.media.session.MediaButtonReceiver",
+                    "com.kapp.youtube.ads.PluginBroadcast",
+                    "com.google.firebase.iid.FirebaseInstanceIdReceiver"
+                ]
+            }
+        }
+    },
+    "code_analysis": {
+        "network": {
+            "hardcoded_urls": [
+                "http://.css",
+                "http://.jpg",
+                "http://An",
+                "http://Descriptionrelatively",
+                "http://In",
+                "http://UA-Compatible",
+                "http://according",
+                "http://addEventListenerresponsible",
+                "http://applicationslink",
+                "http://assets.applovin.com",
+                "http://ator",
+                "http://cdnjs.cloudflare.com",
+                "http://clients1.google.com",
+                "http://cript",
+                "http://d.applovin.com",
+                "http://dictionaryperceptionrevolutionfoundationpx",
+                "http://encoding",
+                "http://familiar",
+                "http://g.co",
+                "http://html4",
+                "http://i",
+                "http://imEnglish",
+                "http://img.applovin.com",
+                "http://interested",
+                "http://interpreted",
+                "http://ip-api.com",
+                "http://iparticipation",
+                "http://link",
+                "http://mathematicsmargin-top",
+                "http://navigation",
+                "http://ns.adobe.com",
+                "http://option",
+                "http://pdn.applovin.com",
+                "http://px",
+                "http://raw.githubusercontent.com",
+                "http://res.applovin.com",
+                "http://res1.applovin.com",
+                "http://res2.applovin.com",
+                "http://res3.applovin.com",
+                "http://s",
+                "http://schemas.android.com",
+                "http://schemas.applovin.com",
+                "http://site_name",
+                "http://stage-assets.applovin.com",
+                "http://stage-img.applovin.com",
+                "http://stage-pdn.applovin.com",
+                "http://stage-vid.applovin.com",
+                "http://staticsuggested",
+                "http://style",
+                "http://u.appl.vn",
+                "http://vid.applovin.com",
+                "http://whether",
+                "http://ws.audioscrobbler.com",
+                "http://www",
+                "http://www-",
+                "http://www.",
+                "http://www.C",
+                "http://www.a",
+                "http://www.css",
+                "http://www.hortcut",
+                "http://www.icon",
+                "http://www.interpretation",
+                "http://www.language",
+                "http://www.style",
+                "http://www.text-decoration",
+                "http://www.w3.org",
+                "http://www.wencodeURIComponent",
+                "http://www.years",
+                "http://w\u00e0",
+                "http://xt",
+                "http://youtu.be",
+                "http://youtube.com",
+                "https://a.applovin.com",
+                "https://a.applvn.com",
+                "https://aIn",
+                "https://accounts.google.com",
+                "https://aomedia.org",
+                "https://app-measurement.com",
+                "https://applovin.com.",
+                "https://assets.applovin.com",
+                "https://cdnjs.cloudflare.com",
+                "https://d.applovin.com",
+                "https://d.applvn.com",
+                "https://developer.android.com",
+                "https://developer.apple.com",
+                "https://dns.google",
+                "https://dontkillmyapp.com",
+                "https://drive.google.com",
+                "https://firebase-settings.crashlytics.com",
+                "https://firebase.google.com",
+                "https://firebaseinstallations.googleapis.com",
+                "https://firebaseremoteconfig.googleapis.com",
+                "https://goo.gl",
+                "https://google.com",
+                "https://i.imgur.com",
+                "https://i.ytimg.com",
+                "https://img.applovin.com",
+                "https://ipinfo.io",
+                "https://khang-nt.github.io",
+                "https://m.facebook.com",
+                "https://m.youtube.com",
+                "https://monetization-support.applovin.com",
+                "https://ms.applovin.com",
+                "https://ms.applvn.com",
+                "https://music.youtube.com",
+                "https://pagead2.googlesyndication.com",
+                "https://pdn.applovin.com",
+                "https://play.google.com",
+                "https://plus.google.com",
+                "https://prod-a.applovin.com",
+                "https://raw.githubusercontent.com",
+                "https://res.applovin.com",
+                "https://res1.applovin.com",
+                "https://res2.applovin.com",
+                "https://res3.applovin.com",
+                "https://rt.applovin.com",
+                "https://rt.applvn.com",
+                "https://sb-mirror.ymusicapp.com",
+                "https://stage-assets.applovin.com",
+                "https://stage-img.applovin.com",
+                "https://stage-pdn.applovin.com",
+                "https://stage-vid.applovin.com",
+                "https://u.appl.vn",
+                "https://vid.applovin.com",
+                "https://was",
+                "https://www.World",
+                "https://www.applovin.com",
+                "https://www.facebook.com",
+                "https://www.google.com",
+                "https://www.googleadservices.com",
+                "https://www.googleapis.com",
+                "https://www.recent",
+                "https://www.youtube.com",
+                "https://ymusic.io",
+                "https://youtu.be",
+                "https://youtube.com"
+            ],
+            "hardcoded_ips": [
+                "8.8.4.4",
+                "8.8.8.8"
+            ],
+            "geolocated_ips": {
+                "8.8.4.4": {
+                    "error": "Geolocation request failed: 429 Client Error: Too Many Requests for url: https://ipinfo.io/8.8.4.4/json"
+                },
+                "8.8.8.8": {
+                    "error": "Geolocation request failed: 429 Client Error: Too Many Requests for url: https://ipinfo.io/8.8.8.8/json"
+                }
+            }
+        },
+        "trackers_detected": [
+            "Firebase",
+            "Google AdMob"
+        ],
+        "suspicious_api_calls": {
+            "Reflection": [
+                "Ljava/lang/reflect/Method;->invoke"
+            ],
+            "Dynamic Code Loading": [
+                "Ldalvik/system/DexClassLoader;-><init>"
+            ],
+            "Command Execution": [
+                "Ljava/lang/Runtime;->exec"
+            ],
+            "Crypto": [
+                "Ljavax/crypto/Cipher;->getInstance"
+            ]
+        }
+    },
+    "resource_analysis": {
+        "native_libraries": "Could not retrieve native libraries (common in some APKs)."
+    }
+}

@@ -1,0 +1,241 @@
+{
+    "file_metadata": {
+        "file_name": "YONO SBI.apk",
+        "file_size_bytes": 111735145,
+        "analysis_timestamp_utc": "2025-09-01T07:04:09.965061",
+        "hashes": {
+            "md5": "e513cd3d53bee2729d102555ed86e4d2",
+            "sha1": "125c037396ddaa929e495c3b62add495c743efbf",
+            "sha256": "7cc2067824be29c747ba9a94814d0ff732fe67bcddc388c97027ecf6905a440d"
+        }
+    },
+    "app_identity": {
+        "package_name": "com.sbi.lotusintouch",
+        "app_label": "YONO SBI",
+        "version_code": "1243006",
+        "version_name": "1.24.30",
+        "min_sdk_version": "31",
+        "target_sdk_version": "34",
+        "main_activity": "com.sbi.lotusintouch.MainActivity"
+    },
+    "certificate_analysis": {
+        "is_self_signed": true,
+        "fingerprint_sha256": "435776891f2ca214e3ed167c42f60e47d96fa49e0c9ea76dbd9936fa54f15f42",
+        "issuer": "CN=LOTUS,OU=SBI GITC,O=SBI,L=NAVI MUMBAI,ST=MAHARASHTRA,C=IN",
+        "subject": "CN=LOTUS,OU=SBI GITC,O=SBI,L=NAVI MUMBAI,ST=MAHARASHTRA,C=IN",
+        "valid_from_utc": "2017-09-13T14:06:21+00:00",
+        "valid_to_utc": "2067-09-01T14:06:21+00:00",
+        "serial_number": 1574827960
+    },
+    "manifest_analysis": {
+        "permissions": {
+            "count": 29,
+            "list": [
+                "android.permission.NFC",
+                "android.permission.CHANGE_WIFI_STATE",
+                "android.permission.WRITE_EXTERNAL_STORAGE",
+                "android.permission.CAMERA",
+                "android.permission.READ_SMS",
+                "android.permission.RECEIVE_BOOT_COMPLETED",
+                "android.permission.FOREGROUND_SERVICE",
+                "android.permission.READ_PHONE_NUMBERS",
+                "android.permission.ACCESS_FINE_LOCATION",
+                "android.permission.READ_MEDIA_IMAGES",
+                "android.permission.USE_BIOMETRIC",
+                "android.permission.USE_CREDENTIALS",
+                "android.permission.ACCESS_NETWORK_STATE",
+                "android.permission.SEND_SMS",
+                "android.permission.POST_NOTIFICATIONS",
+                "android.permission.USE_FINGERPRINT",
+                "android.permission.RECEIVE_SMS",
+                "android.permission.BLUETOOTH",
+                "android.permission.READ_PHONE_STATE",
+                "android.permission.ACCESS_WIFI_STATE",
+                "android.permission.READ_CONTACTS",
+                "android.permission.WAKE_LOCK",
+                "android.permission.INTERNET",
+                "android.permission.FLASHLIGHT",
+                "android.permission.GET_ACCOUNTS",
+                "com.google.android.c2dm.permission.RECEIVE",
+                "com.sbi.lotusintouch.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+                "android.permission.ACCESS_COARSE_LOCATION",
+                "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"
+            ],
+            "suspicious_permissions": {
+                "HIGH_RISK": {
+                    "android.permission.SEND_SMS": "Allows an application to send SMS messages.",
+                    "android.permission.READ_CONTACTS": "Allows an application to read the user's contacts data.",
+                    "android.permission.WRITE_EXTERNAL_STORAGE": "Allows an application to write to external storage.",
+                    "android.permission.ACCESS_FINE_LOCATION": "Allows an app to get precise location.",
+                    "android.permission.CAMERA": "Required to be able to access the camera device."
+                },
+                "MEDIUM_RISK": {
+                    "android.permission.GET_ACCOUNTS": "Allows access to the list of accounts in the Accounts Service.",
+                    "android.permission.READ_PHONE_STATE": "Allows read only access to phone state, including the phone number of the device.",
+                    "android.permission.RECEIVE_BOOT_COMPLETED": "Allows an application to receive the ACTION_BOOT_COMPLETED that is broadcast after the system finishes booting.",
+                    "android.permission.INTERNET": "Allows applications to open network sockets."
+                }
+            }
+        },
+        "components": {
+            "counts": {
+                "activities": 19,
+                "services": 16,
+                "receivers": 13,
+                "providers": 5
+            },
+            "all_components": {
+                "activities": [
+                    "o.ClearcutLoggerzzb",
+                    "o.getStatus",
+                    "com.sbi.lotusintouch.MainActivity",
+                    "o.removeOnContextAvailableListener",
+                    "androidx.appcompat.app.ScanQrActivity",
+                    "o.ModuleInstallRequestBuilder",
+                    "o.checkMainThread",
+                    "com.google.android.gms.common.api.GoogleApiActivity",
+                    "o.deferredInstall",
+                    "androidx.biometric.DeviceCredentialHandlerActivity",
+                    "o.IdentityProviders",
+                    "com.sbi.upi.common.SendSMS",
+                    "com.sbi.lotusintouch.ShortcutHelperActivity",
+                    "com.ibm.mobilefirstplatform.clientsdk.android.push.api.MFPPushNotificationHandler",
+                    "org.npci.upi.security.pinactivitycomponent.GetCredential",
+                    "org.npci.upi.security.pinactivitycomponent.UserAuthInfoActivity",
+                    "com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+                    "o.FastJsonResponse",
+                    "o.Asserts"
+                ],
+                "services": [
+                    "com.google.firebase.components.ComponentDiscoveryService",
+                    "o.getTracingController",
+                    "com.google.android.gms.measurement.AppMeasurementJobService",
+                    "androidx.work.impl.background.systemjob.SystemJobService",
+                    "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+                    "o.WebSettingsCompatMenuItemFlags",
+                    "o.webMessageCompatFromBoundaryInterface",
+                    "com.ibm.mobilefirstplatform.clientsdk.android.push.api.MFPPush",
+                    "o.SavePasswordRequest",
+                    "com.google.android.gms.measurement.AppMeasurementService",
+                    "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+                    "com.google.android.gms.auth.api.signin.RevocationBoundService",
+                    "org.npci.upi.security.pinactivitycomponent.CLRemoteServiceImpl",
+                    "androidx.camera.core.impl.MetadataHolderService",
+                    "com.ibm.fcmtest.myIntentService",
+                    "com.google.firebase.messaging.FirebaseMessagingService"
+                ],
+                "receivers": [
+                    "o.VolleyLog",
+                    "androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver",
+                    "o.getProxyController$IconCompatParcelizer",
+                    "com.google.android.gms.measurement.AppMeasurementReceiver",
+                    "o.getProxyController$write",
+                    "o.setPublicKeyCredentialRequestOptions",
+                    "o.getProxyController$MediaBrowserCompatCustomActionResultReceiver",
+                    "com.google.firebase.iid.FirebaseInstanceIdReceiver",
+                    "o.getWebkitToCompatConverter",
+                    "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+                    "androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver",
+                    "o.ImageLoader2",
+                    "o.getProxyController$read"
+                ],
+                "providers": [
+                    "org.apache.cordova.camera.FileProvider",
+                    "o.hasResolution",
+                    "com.google.firebase.provider.FirebaseInitProvider",
+                    "o.createProvider",
+                    "o.setClientDataHash"
+                ]
+            },
+            "exported_components": {
+                "activities": [
+                    ".MainActivity",
+                    "androidx.appcompat.app.ScanQrActivity",
+                    "androidx.biometric.DeviceCredentialHandlerActivity"
+                ]
+            }
+        }
+    },
+    "code_analysis": {
+        "network": {
+            "hardcoded_urls": [
+                "http://books.google.",
+                "http://google.com",
+                "http://javax.xml.XMLConstants",
+                "http://maps.google.",
+                "http://ns.adobe.com",
+                "http://play.google.com",
+                "http://schemas.android.com",
+                "http://schemas.xmlsoap.org",
+                "http://www.example.com",
+                "http://www.google",
+                "http://www.google.",
+                "http://www.google.com",
+                "http://www.nue.et-inf.uni-siegen.de",
+                "http://www.w3.org",
+                "http://www.xmlsecurity.org",
+                "http://xml.apache.org",
+                "http://zxing.appspot.com",
+                "https://accounts.google.com",
+                "https://api.whatsapp.com",
+                "https://app-measurement.com",
+                "https://developer.android.com",
+                "https://firebase.google.com",
+                "https://goo.gl",
+                "https://google.com",
+                "https://login.live.com",
+                "https://login.yahoo.com",
+                "https://market.android.com",
+                "https://pagead2.googlesyndication.com",
+                "https://play.google.com",
+                "https://plus.google.com",
+                "https://ssl.gstatic.com",
+                "https://twitter.com",
+                "https://upionline.sbi",
+                "https://www.facebook.com",
+                "https://www.google.",
+                "https://www.google.com",
+                "https://www.googleadservices.com",
+                "https://www.googleapis.com",
+                "https://www.linkedin.com",
+                "https://www.paypal.com"
+            ],
+            "hardcoded_ips": [
+                "8.0.0.0",
+                "8.0.0.00"
+            ],
+            "geolocated_ips": {
+                "8.0.0.0": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /8.0.0.0/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001C0B1604910>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                },
+                "8.0.0.00": {
+                    "error": "Geolocation request failed: HTTPSConnectionPool(host='ipinfo.io', port=443): Max retries exceeded with url: /8.0.0.00/json (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001C091296850>, 'Connection to ipinfo.io timed out. (connect timeout=5)'))"
+                }
+            }
+        },
+        "trackers_detected": [
+            "Firebase",
+            "Google AdMob"
+        ],
+        "suspicious_api_calls": {
+            "Reflection": [
+                "Ljava/lang/reflect/Method;->invoke"
+            ],
+            "Command Execution": [
+                "Ljava/lang/Runtime;->exec"
+            ],
+            "Device Identifiers": [
+                "Landroid/telephony/TelephonyManager;->getDeviceId"
+            ],
+            "SMS": [
+                "Landroid/telephony/SmsManager;->sendTextMessage"
+            ],
+            "Crypto": [
+                "Ljavax/crypto/Cipher;->getInstance"
+            ]
+        }
+    },
+    "resource_analysis": {
+        "native_libraries": "Could not retrieve native libraries (common in some APKs)."
+    }
+}

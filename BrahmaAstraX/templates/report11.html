@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forensic APK Report</title>
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <style>
+        #map { height: 400px; width: 100%; }
+        /* Add more styles as needed for the report layout */
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1, h2, h3, h4 { color: #333; }
+        ul { list-style-type: disc; padding-left: 20px; }
+        pre { background-color: #f4f4f4; padding: 10px; overflow: auto; }
+        .section { margin-bottom: 20px; }
+        .subsection { display: inline-block; width: 45%; vertical-align: top; }
+        body { font-family: 'Inter', sans-serif; background-color: #f8fafc; }
+        #map { height: 400px; border-radius: 0.75rem; border: 1px solid #e2e8f0; z-index: 0; }
+        .stat-card { 
+            background: white; 
+            border-radius: 1rem; 
+            padding: 1.5rem; 
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1); 
+            border: 1px solid #e2e8f0;
+        }
+        .word-break-all { word-break: break-all; }
+        .high-risk-verdict {
+             background-color: #fef2f2;
+             border-left: 4px solid #ef4444;
+             color: #991b1b;
+        }
+        .benign-verdict {
+            background-color: #f0fdf4;
+            border-left: 4px solid #22c55e;
+            color: #15803d;
+        }
+        details > summary { list-style: none; cursor: pointer; transition: background-color 0.2s; }
+        details > summary::-webkit-details-marker { display: none; }
+        details[open] summary .accordion-arrow { transform: rotate(90deg); }
+        .permission-tag, .code-tag {
+            display: inline-block;
+            background-color: #e5e7eb;
+            color: #374151;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-family: 'monospace';
+            font-size: 0.8rem;
+            margin: 0.125rem;
+        }
+        .monospace { font-family: 'monospace'; }
+    </style>
+</head>
+<body>
+    <a href="{{ url_for('index') }}">← Analyze Another APK</a>
+    
+    <div class="section">
+        {% if report.app_identity.icon_base64 %}
+        <img src="data:image/png;base64,{{ report.app_identity.icon_base64 }}" alt="App Icon" width="64">
+        {% endif %}
+        
+        <h1>{{ report.app_identity.app_label or 'Unknown App' }}</h1>
+        <p>{{ report.app_identity.package_name }}</p>
+    </div>
+    
+    <!-- AI Verdict (assuming prediction is added to template vars; if not, omit or adjust app.py to pass it) -->
+    <div class="section">
+        <h2>AI Verdict</h2>
+        <p>{{ prediction or 'Verdict not available' }}</p>  <!-- prediction passed from app.py -->
+    </div>
+    
+    <!-- File and App Identity -->
+    <div class="section">
+        <h2>File and App Identity</h2>
+        <div class="subsection">
+            <h3>File Details</h3>
+            <p>File Name: {{ report.file_metadata.file_name }}</p>
+            <p>Size: {{ "%.2f"|format(report.file_metadata.file_size_bytes / 1024 / 1024) }} MB</p>
+            <p>MD5: {{ report.file_metadata.hashes.md5 }}</p>
+            <p>SHA1: {{ report.file_metadata.hashes.sha1 }}</p>
+            <p>SHA256: {{ report.file_metadata.hashes.sha256 }}</p>
+        </div>
+        <div class="subsection">
+            <h3>App Details</h3>
+            <p>Version: {{ report.app_identity.version_name }} ({{ report.app_identity.version_code }})</p>
+            <p>Min SDK: {{ report.app_identity.min_sdk_version }}</p>
+            <p>Target SDK: {{ report.app_identity.target_sdk_version }}</p>
+            <p>Main Activity: {{ report.app_identity.main_activity }}</p>
+        </div>
+    </div>
+    
+    <!-- Permissions Analysis -->
+    <div class="section">
+        <h2>Permissions Analysis ({{ report.manifest_analysis.permissions.count }})</h2>
+        {% set high_risk = report.manifest_analysis.permissions.suspicious_permissions.HIGH_RISK %}
+        {% set medium_risk = report.manifest_analysis.permissions.suspicious_permissions.MEDIUM_RISK %}
+        <div class="subsection">
+            <h3>High-Risk Permissions <span>{{ high_risk|length }}</span></h3>
+            <ul>
+                {% for perm, desc in high_risk.items() %}
+                <li>{{ perm }}: {{ desc }}</li>
+                {% else %}
+                <li>None found.</li>
+                {% endfor %}
+            </ul>
+        </div>
+        <div class="subsection">
+            <h3>Medium-Risk Permissions <span>{{ medium_risk|length }}</span></h3>
+            <ul>
+                {% for perm, desc in medium_risk.items() %}
+                <li>{{ perm }}: {{ desc }}</li>
+                {% else %}
+                <li>None found.</li>
+                {% endfor %}
+            </ul>
+        </div>
+    </div>
+    
+    <!-- Code & Network Analysis -->
+    <div class="section">
+        <h2>Code & Network Analysis</h2>
+        {% if report.code_analysis.suspicious_api_calls %}
+        <div>
+            <h3>Suspicious API Calls</h3>
+            {% for category, calls in report.code_analysis.suspicious_api_calls.items() %}
+            <div>
+                <h4>{{ category }}</h4>
+                <ul>
+                    {% for call in calls %}
+                    <li>{{ call }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endfor %}
+        </div>
+        {% endif %}
+        {% if report.code_analysis.network.hardcoded_urls %}
+        <div>
+            <h3>Hardcoded URLs</h3>
+            <ul>
+                {% for url in report.code_analysis.network.hardcoded_urls %}
+                <li>{{ url }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+        {% endif %}
+    </div>
+    
+    <!-- Geolocated Network IPs with Map -->
+    <div class="section">
+        <h2>Geolocated Network IPs</h2>
+        <div id="map"></div>
+        <p>{% if locations and locations != '[]' %}Red markers indicate the top 3 most frequent locations.{% else %}No external IP addresses were identified.{% endif %}</p>
+    </div>
+    
+    <!-- Full JSON Output -->
+    <div class="section">
+        <h2>Full JSON Output</h2>
+        <details>
+            <summary>Click to view the complete analysis data</summary>
+            <pre>{{ report | tojson(indent=4) }}</pre>
+        </details>
+    </div>
+    
+    <!-- Download Report -->
+    <a href="{{ url_for('download_report', filename=filename) }}">Download Full Report (JSON)</a>
+    
+    <!-- Map Rendering Script -->
+    <script>
+        var locations = {{ locations | safe }};  // Passed from Flask
+        
+        if (locations.length > 0) {
+            var map = L.map('map').setView([0, 0], 2);  // Initial world view
+            
+            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+            }).addTo(map);
+            
+            locations.forEach(function(loc) {
+                var markerColor = loc.top_location ? 'red' : 'blue';
+                var marker = L.marker([loc.lat, loc.lon], {
+                    icon: L.divIcon({
+                        className: 'custom-marker',
+                        html: `<div style="background-color: ${markerColor}; width: 20px; height: 20px; border-radius: 50%; border: 2px solid white;"></div>`
+                    })
+                }).addTo(map);
+                
+                marker.bindPopup(`
+                    <b>IP:</b> ${loc.ip}<br>
+                    <b>City:</b> ${loc.city}<br>
+                    <b>Country:</b> ${loc.country}
+                `);
+            });
+            
+            // Fit bounds to all markers
+            var bounds = L.latLngBounds(locations.map(loc => [loc.lat, loc.lon]));
+            map.fitBounds(bounds, {padding: [50, 50]});
+        } else {
+            document.getElementById('map').style.display = 'none';
+        }
+    </script>
+</body>
+</html>

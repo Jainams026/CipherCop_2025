@@ -1,0 +1,17 @@
+# Core analysis and forensics
+androguard
+cryptography
+requests
+
+# Machine Learning and Data Handling
+pandas
+scikit-learn
+xgboost
+
+# Web Application Framework
+Flask
+pandas
+xgboost
+flask
+werkzeug
+weasyprint

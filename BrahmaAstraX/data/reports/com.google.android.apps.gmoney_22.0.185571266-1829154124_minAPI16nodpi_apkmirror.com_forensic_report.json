@@ -1,0 +1,230 @@
+{
+    "file_metadata": {
+        "file_name": "com.google.android.apps.gmoney_22.0.185571266-1829154124_minAPI16nodpi_apkmirror.com.apk",
+        "file_size_bytes": 8212654,
+        "analysis_timestamp_utc": "2025-09-07T18:32:48.324549",
+        "hashes": {
+            "md5": "1b3b773fa18ca8655eb05092d852d664",
+            "sha1": "57bab5355be254d50eaa3574c7bace5e1f9af93e",
+            "sha256": "49eb54a2d52163496d3261ef722975e1ea203b8ff1c5714a1f64238e4c5bb7b1"
+        }
+    },
+    "app_identity": {
+        "package_name": "com.google.android.apps.gmoney",
+        "app_label": "Google Pay Send",
+        "version_code": "1829154124",
+        "version_name": "22.0.185571266",
+        "min_sdk_version": "16",
+        "target_sdk_version": "27",
+        "main_activity": "com.google.android.apps.wallet.entrypoint.WalletRootActivity"
+    },
+    "certificate_analysis": {
+        "is_self_signed": true,
+        "fingerprint_sha256": "e8e789092a754e003b26406ddae01d53c464aadecc32eb43428dcae865708f18",
+        "issuer": "CN=gmoney_android,OU=Android,O=Google Inc.,L=Mountain View,ST=California,C=US",
+        "subject": "CN=gmoney_android,OU=Android,O=Google Inc.,L=Mountain View,ST=California,C=US",
+        "valid_from_utc": "2015-03-30T21:35:49+00:00",
+        "valid_to_utc": "2042-08-15T21:35:49+00:00",
+        "serial_number": 15501592595510010955
+    },
+    "manifest_analysis": {
+        "permissions": {
+            "count": 22,
+            "list": [
+                "android.permission.USE_FINGERPRINT",
+                "com.google.android.apps.gmoney.permission.C2D_MESSAGE",
+                "android.permission.CAMERA",
+                "com.google.android.c2dm.permission.RECEIVE",
+                "android.permission.GET_PACKAGE_SIZE",
+                "android.permission.INTERNET",
+                "android.permission.VIBRATE",
+                "android.permission.FLASHLIGHT",
+                "com.google.android.providers.gsf.permission.READ_GSERVICES",
+                "android.permission.USE_CREDENTIALS",
+                "android.permission.READ_PROFILE",
+                "android.permission.ACCESS_FINE_LOCATION",
+                "android.permission.WRITE_SETTINGS",
+                "android.permission.WRITE_EXTERNAL_STORAGE",
+                "android.permission.WAKE_LOCK",
+                "android.permission.ACCESS_NETWORK_STATE",
+                "android.permission.READ_EXTERNAL_STORAGE",
+                "android.permission.ACCESS_WIFI_STATE",
+                "android.permission.RECEIVE_BOOT_COMPLETED",
+                "android.permission.ACCESS_COARSE_LOCATION",
+                "android.permission.READ_CONTACTS",
+                "android.permission.GET_ACCOUNTS"
+            ],
+            "suspicious_permissions": {
+                "HIGH_RISK": {
+                    "android.permission.WRITE_SETTINGS": "Allows an application to read or write the system settings.",
+                    "android.permission.READ_CONTACTS": "Allows an application to read the user's contacts data.",
+                    "android.permission.WRITE_EXTERNAL_STORAGE": "Allows an application to write to external storage.",
+                    "android.permission.ACCESS_FINE_LOCATION": "Allows an app to get precise location.",
+                    "android.permission.CAMERA": "Required to be able to access the camera device."
+                },
+                "MEDIUM_RISK": {
+                    "android.permission.GET_ACCOUNTS": "Allows access to the list of accounts in the Accounts Service.",
+                    "android.permission.RECEIVE_BOOT_COMPLETED": "Allows an application to receive the ACTION_BOOT_COMPLETED that is broadcast after the system finishes booting.",
+                    "android.permission.INTERNET": "Allows applications to open network sockets."
+                }
+            }
+        },
+        "components": {
+            "counts": {
+                "activities": 46,
+                "services": 13,
+                "receivers": 12,
+                "providers": 1
+            },
+            "all_components": {
+                "activities": [
+                    "com.google.android.apps.wallet.feature.purchaserecord.PurchaseRecordListActivity",
+                    "com.google.android.apps.wallet.feature.p2p.TransferMoneyCompletionActivity",
+                    "com.google.android.apps.wallet.feature.purchaserecord.StoredValueStatementsListActivity",
+                    "com.google.android.libraries.social.login.LoginActivity",
+                    "com.google.android.apps.wallet.feature.pin.MigratePinActivity",
+                    "com.google.android.apps.wallet.feature.reminders.ReminderEditorActivity",
+                    "com.google.android.apps.wallet.feature.transfer.ContactSearchActivity",
+                    "com.google.android.apps.wallet.feature.transfer.ConfirmTransferActivity",
+                    "com.google.android.libraries.social.licenses.LicenseActivity",
+                    "com.google.android.apps.wallet.feature.promotion.brand.BrandMigrationActivity",
+                    "com.google.android.apps.wallet.feature.reminders.RemindersListActivity",
+                    "com.google.android.libraries.social.licenses.LicenseMenuActivity",
+                    "com.google.android.apps.wallet.feature.warmwelcome2.WarmWelcomeActivity",
+                    "com.google.android.gms.common.api.GoogleApiActivity",
+                    "com.google.android.apps.wallet.feature.reminders.RemindersUrlActivity",
+                    "com.google.android.apps.wallet.entrypoint.WalletRootActivity",
+                    "com.google.android.libraries.social.sendkit.ui.SendKitActivity",
+                    "com.google.android.apps.wallet.feature.withdraw.WithdrawActivity",
+                    "com.google.android.libraries.social.notifications.impl.systemtray.NotificationSettingsActivity",
+                    "com.google.android.apps.wallet.feature.notification.NotificationsActivity",
+                    "com.google.android.apps.wallet.feature.transfer.ContactSearchActivityV2",
+                    "com.google.android.apps.wallet.usersetup.ClickThroughActivity",
+                    "com.google.android.apps.wallet.ui.webview.ContinueSessionOnWebActivity",
+                    "com.google.android.apps.wallet.feature.p2p.SendMoneyActivity",
+                    "com.google.android.apps.wallet.feature.transfer.request.MultiRequestMoneyActivity",
+                    "com.google.android.apps.wallet.usersetup.WarmWelcomeActivity",
+                    "com.google.android.apps.wallet.feature.transfer.request.RequestMoneyActivity",
+                    "com.google.android.apps.wallet.settings.ui.NotificationSettingsActivity",
+                    "com.google.android.apps.wallet.feature.pin.VerifyCloudPinActivity",
+                    "com.google.android.apps.wallet.feature.promotion.brand.NewBrandPromoActivity",
+                    "com.google.android.apps.wallet.settings.ui.LowBalanceSettingsActivity",
+                    "com.google.android.apps.wallet.feature.instrument.ui.InstrumentListActivity",
+                    "com.google.android.apps.wallet.settings.ui.AboutActivity",
+                    "com.google.android.apps.wallet.settings.ui.SettingsActivity",
+                    "com.google.android.apps.wallet.settings.ui.SecuritySettingsActivity",
+                    "com.google.android.apps.wallet.entrypoint.LegacyBrandLauncherActivity",
+                    "com.google.android.apps.wallet.settings.ui.PhoneNumberSettingsActivity",
+                    "com.google.android.apps.wallet.feature.instrument.ui.PaymentMethodsLauncherActivity",
+                    "com.google.android.apps.wallet.feature.instrument.ui.WalletBalanceIsStaleActivity",
+                    "com.google.android.apps.wallet.restrictioncheck.WalletRestrictionCheckFailActivity",
+                    "com.google.android.apps.wallet.feature.p2p.VerifyYourIdentityActivity",
+                    "com.google.android.apps.wallet.feature.purchaserecord.TransactionDetailActivity",
+                    "com.google.android.apps.wallet.init.ui.InitializerActivity",
+                    "com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+                    "com.google.android.apps.wallet.rpcrejection.RpcRejectionActivity",
+                    "com.google.android.apps.wallet.feature.purchaserecord.PurchaseRecordActivity"
+                ],
+                "services": [
+                    "com.google.android.libraries.social.async.BackgroundTaskJobService",
+                    "com.google.android.gms.analytics.CampaignTrackingService",
+                    "com.google.android.libraries.social.notifications.scheduled.GunsScheduledTaskService",
+                    "com.google.android.libraries.social.notifications.service.GunsService",
+                    "com.google.android.gms.analytics.AnalyticsJobService",
+                    "com.google.android.gms.analytics.AnalyticsService",
+                    "com.google.android.gms.auth.api.signin.RevocationBoundService",
+                    "com.google.android.apps.wallet.infrastructure.guns.GunsRegistrationService",
+                    "com.google.android.apps.wallet.infrastructure.phenotype.PhenotypeCommitService",
+                    "com.google.android.apps.wallet.infrastructure.phenotype.PhenotypeJobService",
+                    "com.google.android.libraries.social.async.BackgroundTaskService",
+                    "com.google.android.apps.wallet.reset.ResetService",
+                    "com.google.android.apps.wallet.sound.SoundService"
+                ],
+                "receivers": [
+                    "com.google.android.libraries.social.notifications.impl.gcm.receiver.GcmReceiver",
+                    "com.google.android.libraries.social.notifications.impl.AppUpgradeReceiver",
+                    "com.google.android.libraries.social.notifications.impl.LocaleChangeReceiver",
+                    "com.google.android.libraries.social.notifications.installation.impl.AndroidAccountsChangedReceiver",
+                    "com.google.android.gms.analytics.AnalyticsReceiver",
+                    "com.google.android.apps.wallet.feature.promotion.brand.UpgradeReceiver",
+                    "com.google.android.libraries.social.notifications.impl.TimezoneChangeReceiver",
+                    "com.google.android.apps.wallet.infrastructure.phenotype.PhenotypeUpdateBroadcastReceiver",
+                    "com.google.android.gms.analytics.CampaignTrackingReceiver",
+                    "com.google.android.libraries.social.notifications.impl.BootCompletedReceiver",
+                    "com.google.android.libraries.social.jobscheduler.JobSchedulerOnBootComplete",
+                    "com.google.android.libraries.social.jobscheduler.JobSchedulerOnPackageUpgrade"
+                ],
+                "providers": [
+                    "android.support.v4.content.FileProvider"
+                ]
+            },
+            "exported_components": {
+                "activities": [
+                    "com.google.android.libraries.social.licenses.LicenseMenuActivity",
+                    "com.google.android.libraries.social.notifications.impl.systemtray.NotificationSettingsActivity"
+                ],
+                "services": [
+                    "com.google.android.apps.wallet.infrastructure.guns.GunsRegistrationService",
+                    "com.google.android.libraries.social.notifications.service.GunsService",
+                    "com.google.android.gms.auth.api.signin.RevocationBoundService"
+                ],
+                "receivers": [
+                    "com.google.android.apps.wallet.feature.promotion.brand.UpgradeReceiver",
+                    "com.google.android.gms.analytics.CampaignTrackingReceiver",
+                    "com.google.android.libraries.social.jobscheduler.JobSchedulerOnPackageUpgrade",
+                    "com.google.android.libraries.social.jobscheduler.JobSchedulerOnBootComplete",
+                    "com.google.android.libraries.social.notifications.impl.gcm.receiver.GcmReceiver",
+                    "com.google.android.libraries.social.notifications.impl.AppUpgradeReceiver",
+                    "com.google.android.libraries.social.notifications.impl.LocaleChangeReceiver",
+                    "com.google.android.libraries.social.notifications.impl.TimezoneChangeReceiver",
+                    "com.google.android.libraries.social.notifications.impl.BootCompletedReceiver",
+                    "com.google.android.libraries.social.notifications.installation.impl.AndroidAccountsChangedReceiver"
+                ]
+            }
+        }
+    },
+    "code_analysis": {
+        "network": {
+            "hardcoded_urls": [
+                "http://go",
+                "http://goo.gl",
+                "http://hostname",
+                "http://schemas.android.com",
+                "http://wallet.google.com",
+                "http://www.google-analytics.com",
+                "https://accounts.google.com",
+                "https://clients5.google.com",
+                "https://crbug.com",
+                "https://cream-rc.sandbox.google.com",
+                "https://images",
+                "https://lh3.googleusercontent.com",
+                "https://notifications.google.com",
+                "https://pagead2.googlesyndication.com",
+                "https://play.google.com",
+                "https://plus.google.com",
+                "https://ssl.google-analytics.com",
+                "https://support.google.com",
+                "https://wallet-dev.sandbox.google.com",
+                "https://wallet-web.sandbox.google.com",
+                "https://wallet.google.com",
+                "https://www.googleapis.com",
+                "https://www.googletagmanager.com"
+            ],
+            "hardcoded_ips": [],
+            "geolocated_ips": {}
+        },
+        "trackers_detected": [
+            "Firebase",
+            "Google AdMob",
+            "Google Analytics"
+        ],
+        "suspicious_api_calls": {
+            "Reflection": [
+                "Ljava/lang/reflect/Method;->invoke"
+            ]
+        }
+    },
+    "resource_analysis": {
+        "native_libraries": "Could not retrieve native libraries (common in some APKs)."
+    }
+}

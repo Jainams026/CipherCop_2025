@@ -1,0 +1,104 @@
+{
+    "file_metadata": {
+        "file_name": "NetMirror.apk",
+        "file_size_bytes": 51709633,
+        "analysis_timestamp_utc": "2025-09-06T18:47:08.990649",
+        "hashes": {
+            "md5": "aa76bd1becae0c3f8a70d2ecacc4b10d",
+            "sha1": "59c1569efb4aabf9d35bb60d2b437e23005e4a46",
+            "sha256": "70af4ac2a7ec38b06de4fcb6d18dcbdf7ddc2095bb8129f0f84860dcb995dc0c"
+        }
+    },
+    "app_identity": {
+        "package_name": "app.netmirror.netmirrornew",
+        "app_label": "NetMirror",
+        "version_code": "1",
+        "version_name": "3.0",
+        "min_sdk_version": "24",
+        "target_sdk_version": "35",
+        "main_activity": "app.netmirror.netmirrornew.MainActivity"
+    },
+    "certificate_analysis": {
+        "is_self_signed": true,
+        "fingerprint_sha256": "fac61745dc0903786fb9ede62a962b399f7348f0bb6f899b8332667591033b9c",
+        "issuer": "CN=Android Debug,OU=Android,O=Unknown,L=Unknown,ST=Unknown,C=US",
+        "subject": "CN=Android Debug,OU=Android,O=Unknown,L=Unknown,ST=Unknown,C=US",
+        "valid_from_utc": "2013-12-31T22:35:04+00:00",
+        "valid_to_utc": "2052-04-30T22:35:04+00:00",
+        "serial_number": 590261858
+    },
+    "manifest_analysis": {
+        "permissions": {
+            "count": 6,
+            "list": [
+                "android.permission.ACCESS_NETWORK_STATE",
+                "android.permission.INTERNET",
+                "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+                "android.permission.ACCESS_WIFI_STATE",
+                "app.netmirror.netmirrornew.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+                "android.permission.WRITE_SETTINGS"
+            ],
+            "suspicious_permissions": {
+                "HIGH_RISK": {
+                    "android.permission.WRITE_SETTINGS": "Allows an application to read or write the system settings."
+                },
+                "MEDIUM_RISK": {
+                    "android.permission.INTERNET": "Allows applications to open network sockets."
+                }
+            }
+        },
+        "components": {
+            "counts": {
+                "activities": 1,
+                "services": 0,
+                "receivers": 1,
+                "providers": 2
+            },
+            "all_components": {
+                "activities": [
+                    "app.netmirror.netmirrornew.MainActivity"
+                ],
+                "services": [],
+                "receivers": [
+                    "androidx.profileinstaller.ProfileInstallReceiver"
+                ],
+                "providers": [
+                    "androidx.startup.InitializationProvider",
+                    "com.reactnativecommunity.webview.RNCWebViewFileProvider"
+                ]
+            },
+            "exported_components": {
+                "activities": [
+                    "app.netmirror.netmirrornew.MainActivity"
+                ],
+                "receivers": [
+                    "androidx.profileinstaller.ProfileInstallReceiver"
+                ]
+            }
+        }
+    },
+    "code_analysis": {
+        "network": {
+            "hardcoded_urls": [
+                "http://www.android.com",
+                "https://docs.swmansion.com",
+                "https://github.com",
+                "https://youtrack.jetbrains.com"
+            ],
+            "hardcoded_ips": [],
+            "geolocated_ips": {}
+        },
+        "trackers_detected": [],
+        "suspicious_api_calls": {
+            "Reflection": [
+                "Ljava/lang/reflect/Method;->invoke"
+            ],
+            "Command Execution": [
+                "Ljava/lang/Runtime;->exec"
+            ]
+        }
+    },
+    "resource_analysis": {
+        "native_libraries": "Could not retrieve native libraries (common in some APKs)."
+    }
+}
